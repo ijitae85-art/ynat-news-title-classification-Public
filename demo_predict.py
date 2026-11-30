@@ -1,4 +1,5 @@
-"""발표 시연용: 최종 TF-IDF + LinearSVC 모델로 제목 3개를 분류합니다."""
+"""발표 시연용: 최종 TF-IDF + LinearSVC 모델로 제목 3개를 분류한 뒤,
+새 제목을 직접 입력받아 분류합니다. 엔터만 누르면 끝납니다."""
 from pathlib import Path
 from ynat_modeling.data import LABELS
 from ynat_modeling.text_features import SavedTextClassifier
@@ -15,6 +16,16 @@ def main():
     model = SavedTextClassifier(MODEL_DIR)
     for title, prediction in zip(TITLES, model.predict(TITLES), strict=True):
         print(f'{LABELS[int(prediction)]}: {title}')
+
+    print()
+    while True:
+        try:
+            title = input('새 제목 입력 (엔터만 누르면 종료): ').strip()
+        except EOFError:
+            break
+        if not title:
+            break
+        print(f'→ {LABELS[int(model.predict([title])[0])]}')
 
 
 if __name__ == '__main__':
