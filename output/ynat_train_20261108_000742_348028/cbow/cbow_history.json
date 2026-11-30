@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "format_version": 1,
+    "vocab_sha256": "ae35fb7498e34e17ea880fd6075110eb833e789d8dddcfb31655e168c7c84939",
+    "vocab_size": 89434,
+    "pad_id": 0,
+    "unk_id": 1,
+    "train_sha256": "72d5e3b9f85a14f1e71bd3e90701aaef1b8a26f1e381bf1d618f5901cdf19c22",
+    "train_examples": 41110,
+    "context_examples": 108605,
+    "settings": {
+      "dim": 100,
+      "window": 2,
+      "negative_samples": 5,
+      "power": 0.75,
+      "epochs": 5,
+      "batch_size": 128,
+      "lr": 0.001,
+      "clip_norm": 5.0,
+      "seed": 42
+    },
+    "seconds": 1503.84097707
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "mean_loss": 3.9650629723940836
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 3.0621356973221747
+    },
+    {
+      "epoch": 3,
+      "mean_loss": 2.6102296594130907
+    },
+    {
+      "epoch": 4,
+      "mean_loss": 2.3635341956587896
+    },
+    {
+      "epoch": 5,
+      "mean_loss": 2.1614099942256466
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "run_ynat_text.py": "6fc12ffa6784e25583a64ac6bcb21010cf46246c59428bc4184bc2dff36498ed",
+  "ynat_modeling/text_features.py": "bd10e7c21dee5bf69b208c672fb7814f5d0a72b9130755fbf71074aa9ecb8b9d",
+  "ynat_modeling/train_text_experiment.py": "37e3c4d569dd3bc0060be5904503e7364e59842b9297944ecafadfee10b569d3",
+  "ynat_modeling/test_text_features.py": "14fb20ba9c8e7a7dda3feec9cc5ad48f0a29c077e9bebe57124cd9199a183c02"
+}

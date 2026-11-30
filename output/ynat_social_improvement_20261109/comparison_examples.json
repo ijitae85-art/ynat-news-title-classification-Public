@@ -1,0 +1,92 @@
+{
+  "사회 개선 사례": [
+    {
+      "guid": "ynat-v1_dev_00001",
+      "title": "왜 수소충전소만 더 멀리 떨어져야 하나 한경연 규제개혁 건의",
+      "true_label": "사회",
+      "old_prediction": "생활문화",
+      "new_prediction": "사회"
+    },
+    {
+      "guid": "ynat-v1_dev_00004",
+      "title": "기자회견 하는 성 소수자 단체",
+      "true_label": "사회",
+      "old_prediction": "세계",
+      "new_prediction": "사회"
+    },
+    {
+      "guid": "ynat-v1_dev_00010",
+      "title": "세종 경로당·어린이집 2주간 휴원…도서관·박물관도 운영 중단",
+      "true_label": "사회",
+      "old_prediction": "정치",
+      "new_prediction": "사회"
+    },
+    {
+      "guid": "ynat-v1_dev_00011",
+      "title": "한국GM 창원공장 비정규직 해고 후 다시 비정규직 채용해 투입",
+      "true_label": "사회",
+      "old_prediction": "생활문화",
+      "new_prediction": "사회"
+    }
+  ],
+  "사회 남은 오답": [
+    {
+      "guid": "ynat-v1_dev_00000",
+      "title": "5억원 무이자 융자는 되고 7천만원 이사비는 안된다",
+      "true_label": "사회",
+      "old_prediction": "생활문화",
+      "new_prediction": "경제"
+    },
+    {
+      "guid": "ynat-v1_dev_00018",
+      "title": "실업급여 신청은 늘고 채용은 중단…현실화하는 고용 위기",
+      "true_label": "사회",
+      "old_prediction": "사회",
+      "new_prediction": "경제"
+    },
+    {
+      "guid": "ynat-v1_dev_00022",
+      "title": "최저임금 인상에 작년 저임금 노동자 비중 17%로 줄어",
+      "true_label": "사회",
+      "old_prediction": "세계",
+      "new_prediction": "경제"
+    },
+    {
+      "guid": "ynat-v1_dev_00040",
+      "title": "한국 수출 회복 신호…코로나 재확산·미중 갈등은 변수",
+      "true_label": "사회",
+      "old_prediction": "경제",
+      "new_prediction": "경제"
+    }
+  ],
+  "새 모델에서 틀린 사회 사례": [
+    {
+      "guid": "ynat-v1_dev_00018",
+      "title": "실업급여 신청은 늘고 채용은 중단…현실화하는 고용 위기",
+      "true_label": "사회",
+      "old_prediction": "사회",
+      "new_prediction": "경제"
+    },
+    {
+      "guid": "ynat-v1_dev_00064",
+      "title": "정부 싱가포르·일본·태국 등 6개국 여행 자제해달라",
+      "true_label": "사회",
+      "old_prediction": "사회",
+      "new_prediction": "세계"
+    },
+    {
+      "guid": "ynat-v1_dev_00128",
+      "title": "광주 주요 사립대 등록금 감면 현재 계획 없어",
+      "true_label": "사회",
+      "old_prediction": "사회",
+      "new_prediction": "경제"
+    },
+    {
+      "guid": "ynat-v1_dev_00207",
+      "title": "서울 준공업지역 순환정비 사업 본격화…연내 공모 착수",
+      "true_label": "사회",
+      "old_prediction": "사회",
+      "new_prediction": "경제"
+    }
+  ]
+}

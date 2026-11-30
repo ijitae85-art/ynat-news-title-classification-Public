@@ -1,0 +1,200 @@
+{
+  "created_at_kst": "2026-11-09T02:08:00.262617+09:00",
+  "grid": [
+    {
+      "id": "word_c1",
+      "kind": "word",
+      "C": 1.0,
+      "social_weight": 1.0,
+      "augment": false
+    },
+    {
+      "id": "char_c1",
+      "kind": "char",
+      "C": 1.0,
+      "social_weight": 1.0,
+      "augment": false
+    },
+    {
+      "id": "hybrid_c1",
+      "kind": "hybrid",
+      "C": 1.0,
+      "social_weight": 1.0,
+      "augment": false
+    },
+    {
+      "id": "hybrid_social15_c1",
+      "kind": "hybrid",
+      "C": 1.0,
+      "social_weight": 1.5,
+      "augment": false
+    },
+    {
+      "id": "hybrid_social2_c1",
+      "kind": "hybrid",
+      "C": 1.0,
+      "social_weight": 2.0,
+      "augment": false
+    },
+    {
+      "id": "hybrid_social15_c05",
+      "kind": "hybrid",
+      "C": 0.5,
+      "social_weight": 1.5,
+      "augment": false
+    },
+    {
+      "id": "hybrid_social15_c2",
+      "kind": "hybrid",
+      "C": 2.0,
+      "social_weight": 1.5,
+      "augment": false
+    },
+    {
+      "id": "hybrid_social15_aug",
+      "kind": "hybrid",
+      "C": 1.0,
+      "social_weight": 1.5,
+      "augment": true
+    }
+  ],
+  "baseline_validation": {
+    "accuracy": 0.7307355516637478,
+    "macro_f1": 0.7096873767289626,
+    "labels": [
+      "IT과학",
+      "경제",
+      "사회",
+      "생활문화",
+      "세계",
+      "스포츠",
+      "정치"
+    ],
+    "precision": [
+      0.6912621359223301,
+      0.7887029288702929,
+      0.42323651452282157,
+      0.5643939393939394,
+      0.8414322250639387,
+      0.9351724137931035,
+      0.7783375314861462
+    ],
+    "recall": [
+      0.6793893129770993,
+      0.6160130718954249,
+      0.39766081871345027,
+      0.7773913043478261,
+      0.7908653846153846,
+      0.875968992248062,
+      0.8373983739837398
+    ],
+    "f1": [
+      0.685274302213667,
+      0.6917431192660551,
+      0.41005025125628136,
+      0.6539868324798829,
+      0.8153655514250309,
+      0.9046030687124751,
+      0.8067885117493472
+    ],
+    "support": [
+      524,
+      612,
+      513,
+      575,
+      832,
+      774,
+      738
+    ],
+    "confusion_matrix": [
+      [
+        356,
+        23,
+        65,
+        59,
+        10,
+        3,
+        8
+      ],
+      [
+        72,
+        377,
+        58,
+        62,
+        23,
+        4,
+        16
+      ],
+      [
+        37,
+        39,
+        204,
+        107,
+        31,
+        14,
+        81
+      ],
+      [
+        22,
+        10,
+        52,
+        447,
+        16,
+        12,
+        16
+      ],
+      [
+        14,
+        16,
+        46,
+        49,
+        658,
+        11,
+        38
+      ],
+      [
+        7,
+        7,
+        14,
+        39,
+        12,
+        678,
+        17
+      ],
+      [
+        7,
+        6,
+        43,
+        29,
+        32,
+        3,
+        618
+      ]
+    ],
+    "count": 4568
+  },
+  "seed": 42,
+  "selection_rule": "Among candidates improving both original B validation macro-F1 and social F1, select maximal validation macro-F1, then social F1, then stable grid order. If none, keep original B.",
+  "features": "Fit TF-IDF vocabulary/IDF on deduplicated original train titles only. word1-2 max150k and char2-5 max200k, min_df2, sublinear TF, L2 normalization.",
+  "dev_policy": "Use Dev content only for GUID/label/source audit and duplicate exclusion until selection is saved. Evaluate selected new model once. Dev was inspected in earlier work and is not a fresh test.",
+  "training_policy": "No pretrained or downloaded executable code. LinearSVC C grid, social class weights, and one typography augmentation experiment; no data/model replacement.",
+  "original_sha256": {
+    "YNAT_전처리_확인자료/outputs/vocab.tsv": "ae35fb7498e34e17ea880fd6075110eb833e789d8dddcfb31655e168c7c84939",
+    "YNAT_전처리_확인자료/outputs/label2id.json": "14a2c00533c8acf146bcce05120aff9212f064064661204e0905cd9aae5a810e",
+    "YNAT_전처리_확인자료/outputs/split_train_guids.txt": "3d705261f8641b33d30085c8b9c5514318d45be8caa20db765796f5871d4ce96",
+    "YNAT_전처리_확인자료/outputs/split_val_guids.txt": "7ccbc22de9e4c02f453a27fc95a87f0492ed3b7970e8ee7a1f84c6f52ae61b05",
+    "YNAT_전처리_확인자료/outputs/ynat_inputs_train.npz": "72d5e3b9f85a14f1e71bd3e90701aaef1b8a26f1e381bf1d618f5901cdf19c22",
+    "YNAT_전처리_확인자료/outputs/ynat_inputs_val.npz": "448ab5d42d648c2279cae8f4eee1ffc829417c657640fc10f6de3ecc2176d21b",
+    "YNAT_전처리_확인자료/outputs/ynat_inputs_dev.npz": "c29591378235de53b1b64dee74572d0e4e7b404114a9ed29a420e58524225033",
+    "output/ynat_train_20261108_000742_348028/models/B.npz": "61df7e2edb07f98cc537f1032ad4241b99b7184842761b26dbc0c298714d45c9",
+    "output/ynat_train_20261108_000742_348028/cbow/cbow_vectors.npz": "1189e7d492979a78e3fdb1d6bbd0404399a80030928d74363146785fb8e55c77",
+    "output/ynat_train_20261108_000742_348028/final_metrics.json": "4e518faa07adb5caa03036caf3bffbe67842e458b1b6c08508a6534db35ea0c5"
+  },
+  "prepared_sha256": {
+    "social_typography_augmentation.jsonl": "560b52a99ce7d598228f74204cd33ac0416b441ccac8bdc1e3375644a2df8c98",
+    "val.jsonl": "31b60a9e6af6cc0eecf3a87c9130c596683a8ec58941c2746bcaaa66643f79d0",
+    "train.jsonl": "d565222b063efa4cd225e6cbd1d49742d24e4d3073a4f50f4990b99fc295cc4e",
+    "dev.jsonl": "125430408486e41d199cec835b42b87a65ce0f15e8aa0460ffe502088673e8ff"
+  },
+  "external_source_commit": "3efd98708a40ff49251fddde35453f8fbb11f536"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "recipe": {
+      "id": "drop10_frozen",
+      "word_dropout": 0.1,
+      "train_unk": false
+    },
+    "directory": "/workspace/codex-backup-machine-learning/output/ynat_robustness_20261108_011023/drop10_frozen_seed42",
+    "model": "B",
+    "epoch": 17,
+    "train_loss": 0.7205964710410278,
+    "valid_accuracy": 0.7316112084063048,
+    "valid_macro_f1": 0.7045030947860881,
+    "training_seconds": 154.38565347199983,
+    "trainable_parameters": 91207
+  },
+  {
+    "recipe": {
+      "id": "drop25_frozen",
+      "word_dropout": 0.25,
+      "train_unk": false
+    },
+    "directory": "/workspace/codex-backup-machine-learning/output/ynat_robustness_20261108_011023/drop25_frozen_seed42",
+    "model": "B",
+    "epoch": 8,
+    "train_loss": 0.8848668180513022,
+    "valid_accuracy": 0.7215411558669002,
+    "valid_macro_f1": 0.6969946014202136,
+    "training_seconds": 83.49065385400081,
+    "trainable_parameters": 91207
+  },
+  {
+    "recipe": {
+      "id": "drop10_learnunk",
+      "word_dropout": 0.1,
+      "train_unk": true
+    },
+    "directory": "/workspace/codex-backup-machine-learning/output/ynat_robustness_20261108_011023/drop10_learnunk_seed42",
+    "model": "B",
+    "epoch": 16,
+    "train_loss": 0.7241768487524562,
+    "valid_accuracy": 0.7388353765323993,
+    "valid_macro_f1": 0.7051532894919872,
+    "training_seconds": 143.5099394810004,
+    "trainable_parameters": 91307
+  },
+  {
+    "recipe": {
+      "id": "drop25_learnunk",
+      "word_dropout": 0.25,
+      "train_unk": true
+    },
+    "directory": "/workspace/codex-backup-machine-learning/output/ynat_robustness_20261108_011023/drop25_learnunk_seed42",
+    "model": "B",
+    "epoch": 8,
+    "train_loss": 0.8847864666231008,
+    "valid_accuracy": 0.7195709281961471,
+    "valid_macro_f1": 0.6944488274149753,
+    "training_seconds": 82.6543381319998,
+    "trainable_parameters": 91307
+  }
+]

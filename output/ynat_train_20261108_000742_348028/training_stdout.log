@@ -1,0 +1,52 @@
+Python: /workspace/codex-backup-machine-learning/.venv/bin/python
+MODE: train
+입력 자료 검사 중...
+결과 폴더: /workspace/codex-backup-machine-learning/output/ynat_train_20261108_000742_348028
+
+RUN: ynat_modeling.train_cbow
+{'epoch': 1, 'mean_loss': 3.9650629723940836}
+{'epoch': 2, 'mean_loss': 3.0621356973221747}
+{'epoch': 3, 'mean_loss': 2.6102296594130907}
+{'epoch': 4, 'mean_loss': 2.3635341956587896}
+{'epoch': 5, 'mean_loss': 2.1614099942256466}
+
+RUN: ynat_modeling.train_models
+A {'epoch': 1, 'train_loss': 1.1247218451283036, 'valid_accuracy': 0.6536777583187391, 'valid_macro_f1': 0.6296922866639324}
+A {'epoch': 2, 'train_loss': 0.9513677619171096, 'valid_accuracy': 0.6615586690017513, 'valid_macro_f1': 0.6364684604386204}
+A {'epoch': 3, 'train_loss': 0.9241348538483416, 'valid_accuracy': 0.6711908931698775, 'valid_macro_f1': 0.6427739703688056}
+A {'epoch': 4, 'train_loss': 0.9064335273002888, 'valid_accuracy': 0.6700963222416813, 'valid_macro_f1': 0.6441165055174258}
+A {'epoch': 5, 'train_loss': 0.8955604515032767, 'valid_accuracy': 0.670753064798599, 'valid_macro_f1': 0.6317351562386786}
+A {'epoch': 6, 'train_loss': 0.8873288223123469, 'valid_accuracy': 0.6760070052539404, 'valid_macro_f1': 0.6552116441986812}
+A {'epoch': 7, 'train_loss': 0.8805003230747472, 'valid_accuracy': 0.6716287215411558, 'valid_macro_f1': 0.6426375710874349}
+A {'epoch': 8, 'train_loss': 0.8759365817051217, 'valid_accuracy': 0.6764448336252189, 'valid_macro_f1': 0.6539146474080343}
+A {'epoch': 9, 'train_loss': 0.869806516547471, 'valid_accuracy': 0.6843257443082311, 'valid_macro_f1': 0.6550278695998122}
+B {'epoch': 1, 'train_loss': 0.9846388872218984, 'valid_accuracy': 0.6882661996497373, 'valid_macro_f1': 0.6560834345861407}
+B {'epoch': 2, 'train_loss': 0.8515777800037344, 'valid_accuracy': 0.6950525394045534, 'valid_macro_f1': 0.6733669426086216}
+B {'epoch': 3, 'train_loss': 0.8233595742996056, 'valid_accuracy': 0.6985551663747811, 'valid_macro_f1': 0.6672150691414777}
+B {'epoch': 4, 'train_loss': 0.7997531706154187, 'valid_accuracy': 0.7097197898423818, 'valid_macro_f1': 0.6874656267073421}
+B {'epoch': 5, 'train_loss': 0.7816297412962555, 'valid_accuracy': 0.714754816112084, 'valid_macro_f1': 0.6723243873257159}
+B {'epoch': 6, 'train_loss': 0.7663789562081745, 'valid_accuracy': 0.718476357267951, 'valid_macro_f1': 0.6917180516571388}
+B {'epoch': 7, 'train_loss': 0.7511223983428276, 'valid_accuracy': 0.7136602451838879, 'valid_macro_f1': 0.6900921170104949}
+B {'epoch': 8, 'train_loss': 0.7390571223416488, 'valid_accuracy': 0.7110332749562172, 'valid_macro_f1': 0.6866763771505431}
+B {'epoch': 9, 'train_loss': 0.724957938610101, 'valid_accuracy': 0.7178196147110333, 'valid_macro_f1': 0.6949369959061066}
+B {'epoch': 10, 'train_loss': 0.713881030189414, 'valid_accuracy': 0.7272329246935202, 'valid_macro_f1': 0.6968510720489374}
+B {'epoch': 11, 'train_loss': 0.703139810253599, 'valid_accuracy': 0.7263572679509632, 'valid_macro_f1': 0.6985259775117613}
+B {'epoch': 12, 'train_loss': 0.690582604249937, 'valid_accuracy': 0.7116900175131349, 'valid_macro_f1': 0.6859545154487291}
+B {'epoch': 13, 'train_loss': 0.6808951482956093, 'valid_accuracy': 0.7228546409807356, 'valid_macro_f1': 0.6953133486174897}
+B {'epoch': 14, 'train_loss': 0.662347218167373, 'valid_accuracy': 0.7186952714535902, 'valid_macro_f1': 0.6985879508735788}
+B {'epoch': 15, 'train_loss': 0.6521597829534317, 'valid_accuracy': 0.7307355516637478, 'valid_macro_f1': 0.7096873767289626}
+B {'epoch': 16, 'train_loss': 0.6411909857361139, 'valid_accuracy': 0.7338003502626971, 'valid_macro_f1': 0.7053660322472736}
+B {'epoch': 17, 'train_loss': 0.6291373676379154, 'valid_accuracy': 0.7257005253940455, 'valid_macro_f1': 0.7061623913488313}
+B {'epoch': 18, 'train_loss': 0.6174323959206758, 'valid_accuracy': 0.7340192644483362, 'valid_macro_f1': 0.6981925955824743}
+C {'epoch': 1, 'train_loss': 0.9837193857692681, 'valid_accuracy': 0.6856392294220666, 'valid_macro_f1': 0.6543409545021573}
+C {'epoch': 2, 'train_loss': 0.8522444991408923, 'valid_accuracy': 0.6954903677758318, 'valid_macro_f1': 0.6746035375736338}
+C {'epoch': 3, 'train_loss': 0.8230511915361872, 'valid_accuracy': 0.6981173380035026, 'valid_macro_f1': 0.6694539868531193}
+C {'epoch': 4, 'train_loss': 0.7985968091226325, 'valid_accuracy': 0.7062171628721541, 'valid_macro_f1': 0.6844124347874476}
+C {'epoch': 5, 'train_loss': 0.7814584137024133, 'valid_accuracy': 0.7134413309982487, 'valid_macro_f1': 0.6717071256689422}
+C {'epoch': 6, 'train_loss': 0.7660087886560691, 'valid_accuracy': 0.7134413309982487, 'valid_macro_f1': 0.6876148540869564}
+C {'epoch': 7, 'train_loss': 0.750609367695843, 'valid_accuracy': 0.7195709281961471, 'valid_macro_f1': 0.6964636027395473}
+C {'epoch': 8, 'train_loss': 0.7381330818771533, 'valid_accuracy': 0.7167250437828371, 'valid_macro_f1': 0.695706088385726}
+C {'epoch': 9, 'train_loss': 0.7259241640901253, 'valid_accuracy': 0.7123467600700525, 'valid_macro_f1': 0.6865711756891358}
+C {'epoch': 10, 'train_loss': 0.7131650789350641, 'valid_accuracy': 0.7226357267950964, 'valid_macro_f1': 0.688849983788708}
+
+TRAINING_OK: /workspace/codex-backup-machine-learning/output/ynat_train_20261108_000742_348028

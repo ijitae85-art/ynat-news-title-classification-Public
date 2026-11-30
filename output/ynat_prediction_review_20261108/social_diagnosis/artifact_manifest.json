@@ -1,0 +1,51 @@
+{
+  "generated_kst": "2026-11-08T03:41:34.161120+09:00",
+  "files": {
+    "train_val_diagnostic_predictions.npz": {
+      "bytes": 1450890,
+      "sha256": "fb123d367a7814d0eefd2af085ea3d3079eca67451d23665f20b2956953d75f0"
+    },
+    "training_social_error_examples.csv": {
+      "bytes": 1321,
+      "sha256": "b19b1a74190070baab9dde67bb05b07d1c17ff7ee6d5500a983c514a24dac5b2"
+    },
+    "analyze_social_errors.py": {
+      "bytes": 21867,
+      "sha256": "67cba5d71e76405ae2e92475a30f0098a3ffa5b1b2d891fae2f1fd3bf9761cba"
+    },
+    "analysis.json": {
+      "bytes": 51174,
+      "sha256": "cd5a432c351edfed117b333afc848531beb5c6cf501c8fffda6be0ad77ae1a89"
+    },
+    "social_diagnosis.png": {
+      "bytes": 113718,
+      "sha256": "3860217225b43aae08d8626fa64507c381a31240cb7c0997e8c907d98faa53b8"
+    },
+    "exact_token_cohorts.csv": {
+      "bytes": 30641,
+      "sha256": "9be83b17e32bd969de25575abe05c3094cbe9de36ade01430101c9c5581456d6"
+    },
+    "report.html": {
+      "bytes": 11296,
+      "sha256": "68206d002b408a190d2d8c740949a181bae9d043ac4602c35d20024cf0aa9d61"
+    },
+    "exact_token_cohorts.json": {
+      "bytes": 123792,
+      "sha256": "ed648793df10538b8f4cab4b14d4857960a98fd91f7975b53011003d1fd0f682"
+    },
+    "finalize_analysis.py": {
+      "bytes": 9321,
+      "sha256": "5128868f5503cc42124b403c034fc1d7dc06b2b12fd268ccdd259d077d04d6d1"
+    },
+    "execution.json": {
+      "bytes": 855,
+      "sha256": "d95d81685edecb7e20598d19245ef9d2ac104d3929fe1733fbea35b979128e88"
+    }
+  },
+  "local_links_verified": [
+    "social_diagnosis.png",
+    "analysis.json",
+    "exact_token_cohorts.csv",
+    "../report.html"
+  ]
+}

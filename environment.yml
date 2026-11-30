@@ -1,0 +1,13 @@
+name: ml-class
+channels:
+  - defaults
+dependencies:
+  - python=3.13.9
+  - numpy=2.3.5
+  - scipy=1.16.3
+  - scikit-learn=1.7.2
+  - matplotlib=3.10.6
+  - ipykernel=6.31.0
+  - pip
+  - pip:
+      - marimo==0.24.0

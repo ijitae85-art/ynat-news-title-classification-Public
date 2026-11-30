@@ -1,0 +1,29 @@
+[
+  {
+    "model": "A",
+    "epoch": 6,
+    "train_loss": 0.8873288223123469,
+    "valid_accuracy": 0.6760070052539404,
+    "valid_macro_f1": 0.6552116441986812,
+    "training_seconds": 4.466331303000516,
+    "trainable_parameters": 10807
+  },
+  {
+    "model": "B",
+    "epoch": 15,
+    "train_loss": 0.6521597829534317,
+    "valid_accuracy": 0.7307355516637478,
+    "valid_macro_f1": 0.7096873767289626,
+    "training_seconds": 147.5473543070002,
+    "trainable_parameters": 91207
+  },
+  {
+    "model": "C",
+    "epoch": 7,
+    "train_loss": 0.750609367695843,
+    "valid_accuracy": 0.7195709281961471,
+    "valid_macro_f1": 0.6964636027395473,
+    "training_seconds": 88.07234461799999,
+    "trainable_parameters": 91207
+  }
+]

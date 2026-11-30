@@ -1,0 +1,78 @@
+{
+  "started_at_kst": "2026-11-08T01:10:24.514405+09:00",
+  "baseline_run": "/workspace/codex-backup-machine-learning/output/ynat_train_20261108_000742_348028",
+  "input_dir": "/workspace/codex-backup-machine-learning/YNAT_전처리_확인자료/outputs",
+  "baseline_B_validation": {
+    "model": "B",
+    "epoch": 15,
+    "train_loss": 0.6521597829534317,
+    "valid_accuracy": 0.7307355516637478,
+    "valid_macro_f1": 0.7096873767289626,
+    "training_seconds": 147.5473543070002,
+    "trainable_parameters": 91207
+  },
+  "candidates": [
+    {
+      "id": "drop10_frozen",
+      "word_dropout": 0.1,
+      "train_unk": false
+    },
+    {
+      "id": "drop25_frozen",
+      "word_dropout": 0.25,
+      "train_unk": false
+    },
+    {
+      "id": "drop10_learnunk",
+      "word_dropout": 0.1,
+      "train_unk": true
+    },
+    {
+      "id": "drop25_learnunk",
+      "word_dropout": 0.25,
+      "train_unk": true
+    }
+  ],
+  "primary_model": "B",
+  "selection_metric": "internal_validation_macro_f1",
+  "epochs": 20,
+  "patience": 3,
+  "batch_size": 64,
+  "lr": 0.001,
+  "clip_norm": 5.0,
+  "initial_seed": 42,
+  "confirmation_seeds": [
+    43,
+    44
+  ],
+  "confirmation_rule": "If any candidate beats baseline B at seed42, compare best recipe and baseline at seeds42/43/44 using mean internal-val macro-F1.",
+  "final_recipe_rule": "Use improved recipe only if its three-seed mean exceeds the matched baseline mean. Fixed seed42 checkpoints represent the final comparison.",
+  "final_models": "Apply confirmed recipe to A/C at seed42; select A/B/C by internal validation before Dev.",
+  "dev_use": "No Dev metrics during tuning. The official Dev has already been evaluated in the baseline; one follow-up comparison is not a new untouched test set.",
+  "original_input_sha256": {
+    "vocab.tsv": "ae35fb7498e34e17ea880fd6075110eb833e789d8dddcfb31655e168c7c84939",
+    "label2id.json": "14a2c00533c8acf146bcce05120aff9212f064064661204e0905cd9aae5a810e",
+    "split_train_guids.txt": "3d705261f8641b33d30085c8b9c5514318d45be8caa20db765796f5871d4ce96",
+    "split_val_guids.txt": "7ccbc22de9e4c02f453a27fc95a87f0492ed3b7970e8ee7a1f84c6f52ae61b05",
+    "ynat_inputs_train.npz": "72d5e3b9f85a14f1e71bd3e90701aaef1b8a26f1e381bf1d618f5901cdf19c22",
+    "ynat_inputs_val.npz": "448ab5d42d648c2279cae8f4eee1ffc829417c657640fc10f6de3ecc2176d21b",
+    "ynat_inputs_dev.npz": "c29591378235de53b1b64dee74572d0e4e7b404114a9ed29a420e58524225033"
+  },
+  "baseline_vectors_sha256": "1189e7d492979a78e3fdb1d6bbd0404399a80030928d74363146785fb8e55c77",
+  "source_sha256": {
+    "ynat_modeling/__init__.py": "4ebeca4f2cf30a3a70928eb7c5a6455f757f39d7b1a680388f187b8e3095392f",
+    "ynat_modeling/_textbook.py": "019dfbd052035a3b0b4e5d0b364fca32b7ef21ea0c12ecd7192e6fd872ac7a00",
+    "ynat_modeling/artifacts.py": "3f88ccd21bea38e496184d23c0699325763699856f2de1483bc3886c9e2cb5f3",
+    "ynat_modeling/augmentation.py": "93c7661cbcbd7d2908414bcfa16acff6077d0e86cf0b781b50a5ab9260875b9b",
+    "ynat_modeling/cbow.py": "009ea9dd2ec0cce8b1f51a659403894708305de12cbb54cf4c9c728ffcdc2af5",
+    "ynat_modeling/data.py": "3709d55265dbe67e313e81102a1b10f030e5eca98e2a4478735c9caf4c4ee979",
+    "ynat_modeling/evaluate.py": "7d3c9476372a4815d84d9424763cf1f61f70679b59e8314af7e8a92f128f7ffc",
+    "ynat_modeling/models.py": "36d3cf0f34b2159fa46d2d83fb205c714d45e34085d21658cc0e811f77e1307e",
+    "ynat_modeling/predict.py": "e37643a32e913b7ffcacc890cdd1199bc5d460efabe2484481a4d4400847a0a0",
+    "ynat_modeling/robustness_experiment.py": "3d9f44ba37eedb8bb5e69a8c2ba5ee4563885eff6b006aa3e65cd80021e9177f",
+    "ynat_modeling/tests.py": "30e321433c6ca4c56f9c7254941083ad0069ea0e1a980c29dfe916f1c470fcfc",
+    "ynat_modeling/train_cbow.py": "addb05cb296903645002db82e922b710b6481f5424c3e5070ca27767d517c284",
+    "ynat_modeling/train_models.py": "5d64c74629c019d2d2dcc4a25af147104e2b538de176ac9f9c354cbdff3c761b",
+    "ynat_modeling/verify_inputs.py": "5170ee3d531cbc0d9074d52791c60d871fb51a94530fc5b84981ef77947e6333"
+  }
+}

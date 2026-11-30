@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/workspace/codex-backup-machine-learning/.venv/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "ynat_modeling.train_text_experiment",
+    "--run-dir",
+    "/workspace/codex-backup-machine-learning/output/ynat_social_improvement_20261109",
+    "--stage",
+    "train"
+  ],
+  "started_at_kst": "2026-11-09T02:09:31.169655+09:00",
+  "seconds": 52.920255602002726,
+  "exit_code": 0
+}

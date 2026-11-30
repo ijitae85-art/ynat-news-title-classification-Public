@@ -1,0 +1,13 @@
+{
+  "mode": "train",
+  "purpose": "training_with_internal_validation",
+  "python": "/workspace/codex-backup-machine-learning/.venv/bin/python",
+  "python_version": "3.13.9 (main, Nov 19 2025, 22:47:49) [Clang 21.1.4 ]",
+  "numpy_version": "2.3.5",
+  "runner_file": "/workspace/codex-backup-machine-learning/run_ynat.py",
+  "input_dir": "/workspace/codex-backup-machine-learning/YNAT_전처리_확인자료/outputs",
+  "selection": "provided_full_train_val",
+  "vector_dim": 100,
+  "cbow_epochs": 5,
+  "model_epochs": 20
+}

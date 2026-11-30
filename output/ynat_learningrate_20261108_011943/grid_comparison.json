@@ -1,0 +1,34 @@
+[
+  {
+    "recipe": {
+      "id": "lr0005",
+      "lr": 0.0005,
+      "word_dropout": 0.0,
+      "train_unk": false
+    },
+    "directory": "/workspace/codex-backup-machine-learning/output/ynat_learningrate_20261108_011943/lr0005_seed42",
+    "model": "B",
+    "epoch": 6,
+    "train_loss": 0.792493196030772,
+    "valid_accuracy": 0.7145359019264448,
+    "valid_macro_f1": 0.6890786375941775,
+    "training_seconds": 66.31649672399999,
+    "trainable_parameters": 91207
+  },
+  {
+    "recipe": {
+      "id": "lr002",
+      "lr": 0.002,
+      "word_dropout": 0.0,
+      "train_unk": false
+    },
+    "directory": "/workspace/codex-backup-machine-learning/output/ynat_learningrate_20261108_011943/lr002_seed42",
+    "model": "B",
+    "epoch": 6,
+    "train_loss": 0.7431281011547087,
+    "valid_accuracy": 0.726138353765324,
+    "valid_macro_f1": 0.6998987983887582,
+    "training_seconds": 62.61336566800037,
+    "trainable_parameters": 91207
+  }
+]

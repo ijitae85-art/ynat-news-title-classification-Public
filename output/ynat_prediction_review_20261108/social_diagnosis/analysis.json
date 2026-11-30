@@ -1,0 +1,2065 @@
+{
+  "analysis_scope": "Post-hoc diagnosis of fixed B checkpoint; no fitting, model selection, data alteration or new holdout claim.",
+  "started_kst": "2026-11-08T03:38:52.775928+09:00",
+  "completed_kst": "2026-11-08T03:38:58.894030+09:00",
+  "labels": [
+    "IT과학",
+    "경제",
+    "사회",
+    "생활문화",
+    "세계",
+    "스포츠",
+    "정치"
+  ],
+  "split_stats": {
+    "train": [
+      {
+        "label": "IT과학",
+        "n": 4711,
+        "correct": 3359,
+        "accuracy": 0.7130120993419656,
+        "wilson95": [
+          0.6999253417497441,
+          0.7257517499465701
+        ],
+        "mean_length": 6.644236892379538,
+        "mean_known_tokens": 6.644236892379538,
+        "token_unk_rate": 0.0,
+        "true_share": 0.11459498905375821,
+        "predicted_count": 4502,
+        "precision": 0.7461128387383386,
+        "max_length": 11
+      },
+      {
+        "label": "경제",
+        "n": 5506,
+        "correct": 3782,
+        "accuracy": 0.686887032328369,
+        "wilson95": [
+          0.674510676835107,
+          0.6990027927231417
+        ],
+        "mean_length": 6.180167090446785,
+        "mean_known_tokens": 6.180167090446785,
+        "token_unk_rate": 0.0,
+        "true_share": 0.13393334954998784,
+        "predicted_count": 4760,
+        "precision": 0.7945378151260504,
+        "max_length": 12
+      },
+      {
+        "label": "사회",
+        "n": 4620,
+        "correct": 2335,
+        "accuracy": 0.5054112554112554,
+        "wilson95": [
+          0.49099585614450963,
+          0.5198176634030988
+        ],
+        "mean_length": 6.252813852813853,
+        "mean_known_tokens": 6.252813852813853,
+        "token_unk_rate": 0.0,
+        "true_share": 0.11238141571393821,
+        "predicted_count": 4674,
+        "precision": 0.4995721009841677,
+        "max_length": 12
+      },
+      {
+        "label": "생활문화",
+        "n": 5176,
+        "correct": 4294,
+        "accuracy": 0.8295981452859351,
+        "wilson95": [
+          0.8191117132099074,
+          0.8395957061435834
+        ],
+        "mean_length": 5.981066460587326,
+        "mean_known_tokens": 5.981066460587326,
+        "token_unk_rate": 0.0,
+        "true_share": 0.1259061055704208,
+        "predicted_count": 6577,
+        "precision": 0.6528812528508439,
+        "max_length": 13
+      },
+      {
+        "label": "세계",
+        "n": 7488,
+        "correct": 6120,
+        "accuracy": 0.8173076923076923,
+        "wilson95": [
+          0.8083935062786018,
+          0.8258964778487479
+        ],
+        "mean_length": 7.291132478632479,
+        "mean_known_tokens": 7.291132478632479,
+        "token_unk_rate": 0.0,
+        "true_share": 0.18214546339090246,
+        "predicted_count": 7011,
+        "precision": 0.8729139922978177,
+        "max_length": 11
+      },
+      {
+        "label": "스포츠",
+        "n": 6968,
+        "correct": 6313,
+        "accuracy": 0.9059988518943742,
+        "wilson95": [
+          0.8989212728020846,
+          0.9126290232594476
+        ],
+        "mean_length": 7.024540757749713,
+        "mean_known_tokens": 7.024540757749713,
+        "token_unk_rate": 0.0,
+        "true_share": 0.16949647287764535,
+        "predicted_count": 6680,
+        "precision": 0.9450598802395209,
+        "max_length": 12
+      },
+      {
+        "label": "정치",
+        "n": 6641,
+        "correct": 5692,
+        "accuracy": 0.8570998343622949,
+        "wilson95": [
+          0.8484761740657574,
+          0.8653106076645887
+        ],
+        "mean_length": 6.510164131907845,
+        "mean_known_tokens": 6.510164131907845,
+        "token_unk_rate": 0.0,
+        "true_share": 0.1615422038433471,
+        "predicted_count": 6906,
+        "precision": 0.824210831161309,
+        "max_length": 12
+      }
+    ],
+    "val": [
+      {
+        "label": "IT과학",
+        "n": 524,
+        "correct": 356,
+        "accuracy": 0.6793893129770993,
+        "wilson95": [
+          0.6382475627780403,
+          0.717919988781912
+        ],
+        "mean_length": 6.528625954198473,
+        "mean_known_tokens": 4.952290076335878,
+        "token_unk_rate": 0.24144986845951477,
+        "true_share": 0.11471103327495621,
+        "predicted_count": 515,
+        "precision": 0.6912621359223301,
+        "max_length": 10
+      },
+      {
+        "label": "경제",
+        "n": 612,
+        "correct": 377,
+        "accuracy": 0.6160130718954249,
+        "wilson95": [
+          0.5768706058826512,
+          0.6537082191804147
+        ],
+        "mean_length": 6.17483660130719,
+        "mean_known_tokens": 4.681372549019608,
+        "token_unk_rate": 0.24186292670018522,
+        "true_share": 0.1339754816112084,
+        "predicted_count": 478,
+        "precision": 0.7887029288702929,
+        "max_length": 10
+      },
+      {
+        "label": "사회",
+        "n": 513,
+        "correct": 204,
+        "accuracy": 0.39766081871345027,
+        "wilson95": [
+          0.3562210256834148,
+          0.4406218974064157
+        ],
+        "mean_length": 6.192982456140351,
+        "mean_known_tokens": 4.578947368421052,
+        "token_unk_rate": 0.26062322946175637,
+        "true_share": 0.11230297723292469,
+        "predicted_count": 482,
+        "precision": 0.42323651452282157,
+        "max_length": 10
+      },
+      {
+        "label": "생활문화",
+        "n": 575,
+        "correct": 447,
+        "accuracy": 0.7773913043478261,
+        "wilson95": [
+          0.7416114115221165,
+          0.8094894039756476
+        ],
+        "mean_length": 5.940869565217391,
+        "mean_known_tokens": 4.333913043478261,
+        "token_unk_rate": 0.27049180327868855,
+        "true_share": 0.1258756567425569,
+        "predicted_count": 792,
+        "precision": 0.5643939393939394,
+        "max_length": 13
+      },
+      {
+        "label": "세계",
+        "n": 832,
+        "correct": 658,
+        "accuracy": 0.7908653846153846,
+        "wilson95": [
+          0.7619253381426974,
+          0.8171318441642028
+        ],
+        "mean_length": 7.314903846153846,
+        "mean_known_tokens": 5.756009615384615,
+        "token_unk_rate": 0.21311206046664477,
+        "true_share": 0.18213660245183888,
+        "predicted_count": 782,
+        "precision": 0.8414322250639387,
+        "max_length": 11
+      },
+      {
+        "label": "스포츠",
+        "n": 774,
+        "correct": 678,
+        "accuracy": 0.875968992248062,
+        "wilson95": [
+          0.8508740089478443,
+          0.8973504439919432
+        ],
+        "mean_length": 6.971576227390181,
+        "mean_known_tokens": 5.627906976744186,
+        "token_unk_rate": 0.1927353595255745,
+        "true_share": 0.16943957968476359,
+        "predicted_count": 725,
+        "precision": 0.9351724137931035,
+        "max_length": 11
+      },
+      {
+        "label": "정치",
+        "n": 738,
+        "correct": 618,
+        "accuracy": 0.8373983739837398,
+        "wilson95": [
+          0.8090403610281547,
+          0.8622621040452736
+        ],
+        "mean_length": 6.4498644986449865,
+        "mean_known_tokens": 4.89159891598916,
+        "token_unk_rate": 0.2415966386554622,
+        "true_share": 0.1615586690017513,
+        "predicted_count": 794,
+        "precision": 0.7783375314861462,
+        "max_length": 10
+      }
+    ],
+    "dev": [
+      {
+        "label": "IT과학",
+        "n": 554,
+        "correct": 304,
+        "accuracy": 0.5487364620938628,
+        "wilson95": [
+          0.5071052209537183,
+          0.5896964762778909
+        ],
+        "mean_length": 6.7111913357400725,
+        "mean_known_tokens": 4.292418772563177,
+        "token_unk_rate": 0.36040882194728346,
+        "true_share": 0.06083232678159657,
+        "predicted_count": 632,
+        "precision": 0.4810126582278481,
+        "max_length": 11
+      },
+      {
+        "label": "경제",
+        "n": 1348,
+        "correct": 761,
+        "accuracy": 0.564540059347181,
+        "wilson95": [
+          0.5379254426444929,
+          0.5907878756700616
+        ],
+        "mean_length": 6.379821958456973,
+        "mean_known_tokens": 4.292284866468843,
+        "token_unk_rate": 0.3272093023255814,
+        "true_share": 0.14801800812561766,
+        "predicted_count": 1111,
+        "precision": 0.684968496849685,
+        "max_length": 11
+      },
+      {
+        "label": "사회",
+        "n": 3701,
+        "correct": 1567,
+        "accuracy": 0.42339908132937043,
+        "wilson95": [
+          0.407568099206686,
+          0.43938891466227337
+        ],
+        "mean_length": 6.394487976222642,
+        "mean_known_tokens": 3.961091596865712,
+        "token_unk_rate": 0.3805459308712921,
+        "true_share": 0.40639068848138793,
+        "predicted_count": 2174,
+        "precision": 0.7207911683532658,
+        "max_length": 12
+      },
+      {
+        "label": "생활문화",
+        "n": 1369,
+        "correct": 1038,
+        "accuracy": 0.758217677136596,
+        "wilson95": [
+          0.7348347146556805,
+          0.7801555600460545
+        ],
+        "mean_length": 6.051132213294376,
+        "mean_known_tokens": 3.4251278305332358,
+        "token_unk_rate": 0.433969097054563,
+        "true_share": 0.1503239266498298,
+        "predicted_count": 2401,
+        "precision": 0.4323198667221991,
+        "max_length": 12
+      },
+      {
+        "label": "세계",
+        "n": 835,
+        "correct": 574,
+        "accuracy": 0.6874251497005988,
+        "wilson95": [
+          0.6551863018264797,
+          0.7179473776175939
+        ],
+        "mean_length": 7.186826347305389,
+        "mean_known_tokens": 4.543712574850299,
+        "token_unk_rate": 0.3677720379936677,
+        "true_share": 0.09168771274843526,
+        "predicted_count": 1030,
+        "precision": 0.5572815533980583,
+        "max_length": 11
+      },
+      {
+        "label": "스포츠",
+        "n": 578,
+        "correct": 455,
+        "accuracy": 0.78719723183391,
+        "wilson95": [
+          0.7519906025674353,
+          0.818611569152872
+        ],
+        "mean_length": 6.903114186851211,
+        "mean_known_tokens": 4.64878892733564,
+        "token_unk_rate": 0.3265664160401002,
+        "true_share": 0.06346766223783902,
+        "predicted_count": 637,
+        "precision": 0.7142857142857143,
+        "max_length": 10
+      },
+      {
+        "label": "정치",
+        "n": 722,
+        "correct": 535,
+        "accuracy": 0.7409972299168975,
+        "wilson95": [
+          0.7078258454128897,
+          0.7716176966595217
+        ],
+        "mean_length": 6.469529085872576,
+        "mean_known_tokens": 4.076177285318559,
+        "token_unk_rate": 0.3699421965317919,
+        "true_share": 0.07927967497529373,
+        "predicted_count": 1122,
+        "precision": 0.4768270944741533,
+        "max_length": 10
+      }
+    ]
+  },
+  "metrics": {
+    "train": {
+      "accuracy": 0.7758452931160301,
+      "macro_f1": 0.7584024165245667,
+      "labels": [
+        "IT과학",
+        "경제",
+        "사회",
+        "생활문화",
+        "세계",
+        "스포츠",
+        "정치"
+      ],
+      "precision": [
+        0.7461128387383386,
+        0.7945378151260504,
+        0.4995721009841677,
+        0.6528812528508439,
+        0.8729139922978177,
+        0.9450598802395209,
+        0.824210831161309
+      ],
+      "recall": [
+        0.7130120993419656,
+        0.686887032328369,
+        0.5054112554112554,
+        0.8295981452859351,
+        0.8173076923076923,
+        0.9059988518943742,
+        0.8570998343622949
+      ],
+      "f1": [
+        0.7291870183436449,
+        0.7368010909799337,
+        0.5024747148698085,
+        0.7307070535182507,
+        0.8441961514587213,
+        0.9251172332942555,
+        0.8403336532073522
+      ],
+      "support": [
+        4711,
+        5506,
+        4620,
+        5176,
+        7488,
+        6968,
+        6641
+      ],
+      "confusion_matrix": [
+        [
+          3359,
+          310,
+          520,
+          365,
+          73,
+          33,
+          51
+        ],
+        [
+          511,
+          3782,
+          545,
+          373,
+          149,
+          37,
+          109
+        ],
+        [
+          314,
+          362,
+          2335,
+          755,
+          258,
+          81,
+          515
+        ],
+        [
+          143,
+          93,
+          407,
+          4294,
+          80,
+          56,
+          103
+        ],
+        [
+          103,
+          129,
+          368,
+          292,
+          6120,
+          130,
+          346
+        ],
+        [
+          50,
+          49,
+          118,
+          261,
+          87,
+          6313,
+          90
+        ],
+        [
+          22,
+          35,
+          381,
+          237,
+          244,
+          30,
+          5692
+        ]
+      ],
+      "count": 41110
+    },
+    "val": {
+      "accuracy": 0.7307355516637478,
+      "macro_f1": 0.7096873767289626,
+      "labels": [
+        "IT과학",
+        "경제",
+        "사회",
+        "생활문화",
+        "세계",
+        "스포츠",
+        "정치"
+      ],
+      "precision": [
+        0.6912621359223301,
+        0.7887029288702929,
+        0.42323651452282157,
+        0.5643939393939394,
+        0.8414322250639387,
+        0.9351724137931035,
+        0.7783375314861462
+      ],
+      "recall": [
+        0.6793893129770993,
+        0.6160130718954249,
+        0.39766081871345027,
+        0.7773913043478261,
+        0.7908653846153846,
+        0.875968992248062,
+        0.8373983739837398
+      ],
+      "f1": [
+        0.685274302213667,
+        0.6917431192660551,
+        0.41005025125628136,
+        0.6539868324798829,
+        0.8153655514250309,
+        0.9046030687124751,
+        0.8067885117493472
+      ],
+      "support": [
+        524,
+        612,
+        513,
+        575,
+        832,
+        774,
+        738
+      ],
+      "confusion_matrix": [
+        [
+          356,
+          23,
+          65,
+          59,
+          10,
+          3,
+          8
+        ],
+        [
+          72,
+          377,
+          58,
+          62,
+          23,
+          4,
+          16
+        ],
+        [
+          37,
+          39,
+          204,
+          107,
+          31,
+          14,
+          81
+        ],
+        [
+          22,
+          10,
+          52,
+          447,
+          16,
+          12,
+          16
+        ],
+        [
+          14,
+          16,
+          46,
+          49,
+          658,
+          11,
+          38
+        ],
+        [
+          7,
+          7,
+          14,
+          39,
+          12,
+          678,
+          17
+        ],
+        [
+          7,
+          6,
+          43,
+          29,
+          32,
+          3,
+          618
+        ]
+      ],
+      "count": 4568
+    },
+    "dev": {
+      "accuracy": 0.5747227407488745,
+      "macro_f1": 0.5943556258934245,
+      "labels": [
+        "IT과학",
+        "경제",
+        "사회",
+        "생활문화",
+        "세계",
+        "스포츠",
+        "정치"
+      ],
+      "precision": [
+        0.4810126582278481,
+        0.684968496849685,
+        0.7207911683532658,
+        0.4323198667221991,
+        0.5572815533980583,
+        0.7142857142857143,
+        0.4768270944741533
+      ],
+      "recall": [
+        0.5487364620938628,
+        0.564540059347181,
+        0.42339908132937043,
+        0.758217677136596,
+        0.6874251497005988,
+        0.78719723183391,
+        0.7409972299168975
+      ],
+      "f1": [
+        0.5126475548060707,
+        0.6189507930052867,
+        0.5334468085106382,
+        0.5506631299734748,
+        0.615549597855228,
+        0.7489711934156379,
+        0.5802603036876356
+      ],
+      "support": [
+        554,
+        1348,
+        3701,
+        1369,
+        835,
+        578,
+        722
+      ],
+      "confusion_matrix": [
+        [
+          304,
+          38,
+          88,
+          89,
+          14,
+          6,
+          15
+        ],
+        [
+          93,
+          761,
+          222,
+          169,
+          38,
+          22,
+          43
+        ],
+        [
+          161,
+          248,
+          1567,
+          916,
+          309,
+          92,
+          408
+        ],
+        [
+          46,
+          38,
+          123,
+          1038,
+          42,
+          41,
+          41
+        ],
+        [
+          16,
+          16,
+          69,
+          84,
+          574,
+          14,
+          62
+        ],
+        [
+          7,
+          5,
+          30,
+          48,
+          15,
+          455,
+          18
+        ],
+        [
+          5,
+          5,
+          75,
+          57,
+          38,
+          7,
+          535
+        ]
+      ],
+      "count": 9107
+    }
+  },
+  "social_confusions": [
+    {
+      "predicted": "생활문화",
+      "count": 916,
+      "share_of_errors": 0.42924086223055297
+    },
+    {
+      "predicted": "정치",
+      "count": 408,
+      "share_of_errors": 0.19119025304592316
+    },
+    {
+      "predicted": "세계",
+      "count": 309,
+      "share_of_errors": 0.14479850046860357
+    },
+    {
+      "predicted": "경제",
+      "count": 248,
+      "share_of_errors": 0.1162136832239925
+    },
+    {
+      "predicted": "IT과학",
+      "count": 161,
+      "share_of_errors": 0.07544517338331772
+    },
+    {
+      "predicted": "스포츠",
+      "count": 92,
+      "share_of_errors": 0.04311152764761012
+    }
+  ],
+  "social_correct_vs_incorrect": {
+    "True": {
+      "n": 1567,
+      "correct": 1567,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.9975545216233482,
+        1.0
+      ],
+      "mean_length": 6.458200382897256,
+      "mean_known_tokens": 4.194001276324187,
+      "token_unk_rate": 0.35059288537549405
+    },
+    "False": {
+      "n": 2134,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        1.0842021724855044e-19,
+        0.0017968866703582426
+      ],
+      "mean_length": 6.347703842549203,
+      "mean_known_tokens": 3.790065604498594,
+      "token_unk_rate": 0.40292337221319946
+    }
+  },
+  "unknown_groups": [
+    {
+      "split": "train",
+      "group": "social",
+      "unk_bin": "0%",
+      "n": 4620,
+      "correct": 2335,
+      "accuracy": 0.5054112554112554,
+      "wilson95": [
+        0.49099585614450963,
+        0.5198176634030988
+      ],
+      "mean_length": 6.252813852813853,
+      "mean_known_tokens": 6.252813852813853,
+      "token_unk_rate": 0.0
+    },
+    {
+      "split": "train",
+      "group": "social",
+      "unk_bin": "(0,25%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "train",
+      "group": "social",
+      "unk_bin": "(25,50%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "train",
+      "group": "social",
+      "unk_bin": "(50,75%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "train",
+      "group": "social",
+      "unk_bin": "(75,100%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "train",
+      "group": "other",
+      "unk_bin": "0%",
+      "n": 36490,
+      "correct": 29560,
+      "accuracy": 0.810084954782132,
+      "wilson95": [
+        0.8060279474723496,
+        0.8140766810177883
+      ],
+      "mean_length": 6.661112633598246,
+      "mean_known_tokens": 6.661112633598246,
+      "token_unk_rate": 0.0
+    },
+    {
+      "split": "train",
+      "group": "other",
+      "unk_bin": "(0,25%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "train",
+      "group": "other",
+      "unk_bin": "(25,50%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "train",
+      "group": "other",
+      "unk_bin": "(50,75%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "train",
+      "group": "other",
+      "unk_bin": "(75,100%]",
+      "n": 0,
+      "correct": 0,
+      "accuracy": null,
+      "wilson95": null
+    },
+    {
+      "split": "val",
+      "group": "social",
+      "unk_bin": "0%",
+      "n": 85,
+      "correct": 36,
+      "accuracy": 0.4235294117647059,
+      "wilson95": [
+        0.3240354231287896,
+        0.5296364979251242
+      ],
+      "mean_length": 5.905882352941177,
+      "mean_known_tokens": 5.905882352941177,
+      "token_unk_rate": 0.0
+    },
+    {
+      "split": "val",
+      "group": "social",
+      "unk_bin": "(0,25%]",
+      "n": 183,
+      "correct": 80,
+      "accuracy": 0.4371584699453552,
+      "wilson95": [
+        0.3673134782806191,
+        0.5095875042680541
+      ],
+      "mean_length": 6.721311475409836,
+      "mean_known_tokens": 5.557377049180328,
+      "token_unk_rate": 0.17317073170731706
+    },
+    {
+      "split": "val",
+      "group": "social",
+      "unk_bin": "(25,50%]",
+      "n": 199,
+      "correct": 74,
+      "accuracy": 0.37185929648241206,
+      "wilson95": [
+        0.3077317096873222,
+        0.4408404002920163
+      ],
+      "mean_length": 6.005025125628141,
+      "mean_known_tokens": 3.7336683417085426,
+      "token_unk_rate": 0.3782426778242678
+    },
+    {
+      "split": "val",
+      "group": "social",
+      "unk_bin": "(50,75%]",
+      "n": 39,
+      "correct": 13,
+      "accuracy": 0.3333333333333333,
+      "wilson95": [
+        0.20632956189598373,
+        0.4902260560065401
+      ],
+      "mean_length": 5.487179487179487,
+      "mean_known_tokens": 2.051282051282051,
+      "token_unk_rate": 0.6261682242990654
+    },
+    {
+      "split": "val",
+      "group": "social",
+      "unk_bin": "(75,100%]",
+      "n": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285,
+      "wilson95": [
+        0.02567962434474355,
+        0.5131278292743189
+      ],
+      "mean_length": 5.142857142857143,
+      "mean_known_tokens": 1.0,
+      "token_unk_rate": 0.8055555555555556
+    },
+    {
+      "split": "val",
+      "group": "other",
+      "unk_bin": "0%",
+      "n": 751,
+      "correct": 624,
+      "accuracy": 0.8308921438082557,
+      "wilson95": [
+        0.8024144314934732,
+        0.856001973954731
+      ],
+      "mean_length": 6.588548601864181,
+      "mean_known_tokens": 6.588548601864181,
+      "token_unk_rate": 0.0
+    },
+    {
+      "split": "val",
+      "group": "other",
+      "unk_bin": "(0,25%]",
+      "n": 1653,
+      "correct": 1324,
+      "accuracy": 0.8009679370840895,
+      "wilson95": [
+        0.7810320118825773,
+        0.8195082478404143
+      ],
+      "mean_length": 6.995765275257108,
+      "mean_known_tokens": 5.816696914700544,
+      "token_unk_rate": 0.16854029747492216
+    },
+    {
+      "split": "val",
+      "group": "other",
+      "unk_bin": "(25,50%]",
+      "n": 1408,
+      "correct": 1054,
+      "accuracy": 0.7485795454545454,
+      "wilson95": [
+        0.7252636123939428,
+        0.7705427656003027
+      ],
+      "mean_length": 6.370028409090909,
+      "mean_known_tokens": 4.015625,
+      "token_unk_rate": 0.36960642212063777
+    },
+    {
+      "split": "val",
+      "group": "other",
+      "unk_bin": "(50,75%]",
+      "n": 211,
+      "correct": 114,
+      "accuracy": 0.5402843601895735,
+      "wilson95": [
+        0.4729186475117406,
+        0.6062094690692781
+      ],
+      "mean_length": 5.81042654028436,
+      "mean_known_tokens": 2.213270142180095,
+      "token_unk_rate": 0.6190864600326265
+    },
+    {
+      "split": "val",
+      "group": "other",
+      "unk_bin": "(75,100%]",
+      "n": 32,
+      "correct": 18,
+      "accuracy": 0.5625,
+      "wilson95": [
+        0.3932559113685198,
+        0.7183466888495963
+      ],
+      "mean_length": 4.71875,
+      "mean_known_tokens": 0.71875,
+      "token_unk_rate": 0.847682119205298
+    },
+    {
+      "split": "dev",
+      "group": "social",
+      "unk_bin": "0%",
+      "n": 127,
+      "correct": 58,
+      "accuracy": 0.4566929133858268,
+      "wilson95": [
+        0.3726036076470353,
+        0.5433251805280153
+      ],
+      "mean_length": 5.6299212598425195,
+      "mean_known_tokens": 5.6299212598425195,
+      "token_unk_rate": 0.0
+    },
+    {
+      "split": "dev",
+      "group": "social",
+      "unk_bin": "(0,25%]",
+      "n": 904,
+      "correct": 443,
+      "accuracy": 0.49004424778761063,
+      "wilson95": [
+        0.4575681113419816,
+        0.5226046381782018
+      ],
+      "mean_length": 6.9015486725663715,
+      "mean_known_tokens": 5.615044247787611,
+      "token_unk_rate": 0.1864080782176631
+    },
+    {
+      "split": "dev",
+      "group": "social",
+      "unk_bin": "(25,50%]",
+      "n": 1865,
+      "correct": 830,
+      "accuracy": 0.4450402144772118,
+      "wilson95": [
+        0.42262129166225854,
+        0.4676850802172681
+      ],
+      "mean_length": 6.454691689008043,
+      "mean_known_tokens": 3.9152815013404827,
+      "token_unk_rate": 0.39342083402558564
+    },
+    {
+      "split": "dev",
+      "group": "social",
+      "unk_bin": "(50,75%]",
+      "n": 679,
+      "correct": 218,
+      "accuracy": 0.32106038291605304,
+      "wilson95": [
+        0.28703411348221,
+        0.35709997231323254
+      ],
+      "mean_length": 5.944035346097202,
+      "mean_known_tokens": 2.1899852724594995,
+      "token_unk_rate": 0.6315659068384539
+    },
+    {
+      "split": "dev",
+      "group": "social",
+      "unk_bin": "(75,100%]",
+      "n": 126,
+      "correct": 18,
+      "accuracy": 0.14285714285714285,
+      "wilson95": [
+        0.09231379654107666,
+        0.21453317808906505
+      ],
+      "mean_length": 5.063492063492063,
+      "mean_known_tokens": 0.6349206349206349,
+      "token_unk_rate": 0.8746081504702194
+    },
+    {
+      "split": "dev",
+      "group": "other",
+      "unk_bin": "0%",
+      "n": 134,
+      "correct": 101,
+      "accuracy": 0.753731343283582,
+      "wilson95": [
+        0.6743898886852059,
+        0.8189304851832632
+      ],
+      "mean_length": 5.798507462686567,
+      "mean_known_tokens": 5.798507462686567,
+      "token_unk_rate": 0.0
+    },
+    {
+      "split": "dev",
+      "group": "other",
+      "unk_bin": "(0,25%]",
+      "n": 1398,
+      "correct": 1036,
+      "accuracy": 0.7410586552217453,
+      "wilson95": [
+        0.7174574316522929,
+        0.7633387352459279
+      ],
+      "mean_length": 7.045779685264664,
+      "mean_known_tokens": 5.764663805436338,
+      "token_unk_rate": 0.1818274111675127
+    },
+    {
+      "split": "dev",
+      "group": "other",
+      "unk_bin": "(25,50%]",
+      "n": 2873,
+      "correct": 1959,
+      "accuracy": 0.6818656456665506,
+      "wilson95": [
+        0.6646016448397806,
+        0.6986439545295978
+      ],
+      "mean_length": 6.5708318830490775,
+      "mean_known_tokens": 4.007309432648799,
+      "token_unk_rate": 0.3901366670198114
+    },
+    {
+      "split": "dev",
+      "group": "other",
+      "unk_bin": "(50,75%]",
+      "n": 807,
+      "correct": 468,
+      "accuracy": 0.5799256505576208,
+      "wilson95": [
+        0.5455722381741728,
+        0.6135217481984783
+      ],
+      "mean_length": 5.897149938042132,
+      "mean_known_tokens": 2.201982651796778,
+      "token_unk_rate": 0.6266022273586888
+    },
+    {
+      "split": "dev",
+      "group": "other",
+      "unk_bin": "(75,100%]",
+      "n": 194,
+      "correct": 103,
+      "accuracy": 0.5309278350515464,
+      "wilson95": [
+        0.46078594890232805,
+        0.5998686786541525
+      ],
+      "mean_length": 5.154639175257732,
+      "mean_known_tokens": 0.7783505154639175,
+      "token_unk_rate": 0.849
+    }
+  ],
+  "social_unknown_le25": {
+    "n": 1031,
+    "correct": 501,
+    "accuracy": 0.4859359844810863,
+    "wilson95": [
+      0.45553660336920593,
+      0.5164397803050157
+    ],
+    "mean_length": 6.744907856450048,
+    "mean_known_tokens": 5.616876818622696,
+    "token_unk_rate": 0.16724187517975267
+  },
+  "social_unknown_gt50": {
+    "n": 805,
+    "correct": 236,
+    "accuracy": 0.29316770186335406,
+    "wilson95": [
+      0.2627633328219843,
+      0.3255367025328797
+    ],
+    "mean_length": 5.806211180124223,
+    "mean_known_tokens": 1.946583850931677,
+    "token_unk_rate": 0.6647411210954215
+  },
+  "social_length_controlled_groups": [
+    {
+      "length_range": "1-4",
+      "unk_bin": "<=50%",
+      "n": 333,
+      "correct": 145,
+      "accuracy": 0.43543543543543545,
+      "wilson95": [
+        0.3832180901024972,
+        0.48912541490859607
+      ],
+      "mean_length": 3.7117117117117115,
+      "mean_known_tokens": 2.4594594594594597,
+      "token_unk_rate": 0.33737864077669905
+    },
+    {
+      "length_range": "1-4",
+      "unk_bin": ">50%",
+      "n": 132,
+      "correct": 32,
+      "accuracy": 0.24242424242424243,
+      "wilson95": [
+        0.17727462637976993,
+        0.3221418213649679
+      ],
+      "mean_length": 3.340909090909091,
+      "mean_known_tokens": 0.7803030303030303,
+      "token_unk_rate": 0.7664399092970522
+    },
+    {
+      "length_range": "5-6",
+      "unk_bin": "<=50%",
+      "n": 1046,
+      "correct": 478,
+      "accuracy": 0.4569789674952199,
+      "wilson95": [
+        0.42700295369866537,
+        0.4872698164955135
+      ],
+      "mean_length": 5.661567877629063,
+      "mean_known_tokens": 3.7418738049713194,
+      "token_unk_rate": 0.33907463694697737
+    },
+    {
+      "length_range": "5-6",
+      "unk_bin": ">50%",
+      "n": 370,
+      "correct": 114,
+      "accuracy": 0.3081081081081081,
+      "wilson95": [
+        0.2632352559581445,
+        0.3569245827928926
+      ],
+      "mean_length": 5.4972972972972975,
+      "mean_known_tokens": 1.7459459459459459,
+      "token_unk_rate": 0.6823992133726647
+    },
+    {
+      "length_range": "7-8",
+      "unk_bin": "<=50%",
+      "n": 1224,
+      "correct": 580,
+      "accuracy": 0.4738562091503268,
+      "wilson95": [
+        0.446009071932883,
+        0.5018669347451534
+      ],
+      "mean_length": 7.449346405228758,
+      "mean_known_tokens": 5.174019607843137,
+      "token_unk_rate": 0.30543978942750605
+    },
+    {
+      "length_range": "7-8",
+      "unk_bin": ">50%",
+      "n": 284,
+      "correct": 85,
+      "accuracy": 0.2992957746478873,
+      "wilson95": [
+        0.24900248845146283,
+        0.35494615582283423
+      ],
+      "mean_length": 7.137323943661972,
+      "mean_known_tokens": 2.6267605633802815,
+      "token_unk_rate": 0.6319684262456833
+    },
+    {
+      "length_range": "9-16",
+      "unk_bin": "<=50%",
+      "n": 293,
+      "correct": 128,
+      "accuracy": 0.43686006825938567,
+      "wilson95": [
+        0.3812470871119549,
+        0.49410725137231426
+      ],
+      "mean_length": 9.26962457337884,
+      "mean_known_tokens": 6.918088737201365,
+      "token_unk_rate": 0.2536818851251841
+    },
+    {
+      "length_range": "9-16",
+      "unk_bin": ">50%",
+      "n": 19,
+      "correct": 5,
+      "accuracy": 0.2631578947368421,
+      "wilson95": [
+        0.11806412346782508,
+        0.487915508978151
+      ],
+      "mean_length": 9.052631578947368,
+      "mean_known_tokens": 3.789473684210526,
+      "token_unk_rate": 0.5813953488372093
+    }
+  ],
+  "selected_exact_token_counts": [
+    {
+      "token": "수능",
+      "train_social_docs": 2,
+      "train_other_docs": 5,
+      "val_social_docs": 0,
+      "dev_social_docs": 67,
+      "dev_social_correct": 6,
+      "dev_social_accuracy": 0.08955223880597014,
+      "train_social_per_1000": 0.4329004329004329,
+      "dev_social_per_1000": 18.10321534720346,
+      "train_by_label": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "dev_social_predictions": [
+        1,
+        5,
+        6,
+        46,
+        5,
+        0,
+        4
+      ]
+    },
+    {
+      "token": "유은혜",
+      "train_social_docs": 1,
+      "train_other_docs": 6,
+      "val_social_docs": 0,
+      "dev_social_docs": 28,
+      "dev_social_correct": 5,
+      "dev_social_accuracy": 0.17857142857142858,
+      "train_social_per_1000": 0.21645021645021645,
+      "dev_social_per_1000": 7.565522831667117,
+      "train_by_label": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        6
+      ],
+      "dev_social_predictions": [
+        0,
+        0,
+        5,
+        2,
+        0,
+        0,
+        21
+      ]
+    },
+    {
+      "token": "최저임금",
+      "train_social_docs": 9,
+      "train_other_docs": 16,
+      "val_social_docs": 2,
+      "dev_social_docs": 23,
+      "dev_social_correct": 3,
+      "dev_social_accuracy": 0.13043478260869565,
+      "train_social_per_1000": 1.948051948051948,
+      "dev_social_per_1000": 6.214536611726561,
+      "train_by_label": [
+        0,
+        5,
+        9,
+        0,
+        1,
+        0,
+        10
+      ],
+      "dev_social_predictions": [
+        0,
+        7,
+        3,
+        1,
+        5,
+        1,
+        6
+      ]
+    },
+    {
+      "token": "전교조",
+      "train_social_docs": 1,
+      "train_other_docs": 3,
+      "val_social_docs": 1,
+      "dev_social_docs": 35,
+      "dev_social_correct": 16,
+      "dev_social_accuracy": 0.45714285714285713,
+      "train_social_per_1000": 0.21645021645021645,
+      "dev_social_per_1000": 9.456903539583896,
+      "train_by_label": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "dev_social_predictions": [
+        0,
+        3,
+        16,
+        4,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "token": "민주노총",
+      "train_social_docs": 6,
+      "train_other_docs": 3,
+      "val_social_docs": 0,
+      "dev_social_docs": 56,
+      "dev_social_correct": 23,
+      "dev_social_accuracy": 0.4107142857142857,
+      "train_social_per_1000": 1.2987012987012987,
+      "dev_social_per_1000": 15.131045663334234,
+      "train_by_label": [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        3
+      ],
+      "dev_social_predictions": [
+        0,
+        1,
+        23,
+        13,
+        5,
+        0,
+        14
+      ]
+    },
+    {
+      "token": "학교",
+      "train_social_docs": 10,
+      "train_other_docs": 8,
+      "val_social_docs": 0,
+      "dev_social_docs": 57,
+      "dev_social_correct": 37,
+      "dev_social_accuracy": 0.6491228070175439,
+      "train_social_per_1000": 2.1645021645021645,
+      "dev_social_per_1000": 15.401242907322345,
+      "train_by_label": [
+        1,
+        0,
+        10,
+        0,
+        5,
+        2,
+        0
+      ],
+      "dev_social_predictions": [
+        0,
+        0,
+        37,
+        6,
+        11,
+        0,
+        3
+      ]
+    },
+    {
+      "token": "게시판",
+      "train_social_docs": 236,
+      "train_other_docs": 455,
+      "val_social_docs": 19,
+      "dev_social_docs": 108,
+      "dev_social_correct": 89,
+      "dev_social_accuracy": 0.8240740740740741,
+      "train_social_per_1000": 51.082251082251084,
+      "dev_social_per_1000": 29.181302350716024,
+      "train_by_label": [
+        169,
+        152,
+        236,
+        110,
+        4,
+        11,
+        9
+      ],
+      "dev_social_predictions": [
+        4,
+        4,
+        89,
+        10,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "token": "전국",
+      "train_social_docs": 19,
+      "train_other_docs": 183,
+      "val_social_docs": 1,
+      "dev_social_docs": 42,
+      "dev_social_correct": 4,
+      "dev_social_accuracy": 0.09523809523809523,
+      "train_social_per_1000": 4.112554112554113,
+      "dev_social_per_1000": 11.348284247500676,
+      "train_by_label": [
+        20,
+        26,
+        19,
+        128,
+        2,
+        4,
+        3
+      ],
+      "dev_social_predictions": [
+        4,
+        9,
+        4,
+        14,
+        1,
+        2,
+        8
+      ]
+    }
+  ],
+  "representation_stats": {
+    "embedding_dim": 100,
+    "frozen_in_classifier": true,
+    "vocab_non_special": 89432,
+    "train_tokens": 271952,
+    "singleton_vocabulary": 63481,
+    "vocabulary_frequency_at_most_2": 74262,
+    "unknown_training_occurrences": 0,
+    "unk_equals_initial": true,
+    "known_vectors_without_cbow_input_context": 5707,
+    "known_vectors_equal_initial": 5707,
+    "social_train_titles_without_complete_cbow_window": 574,
+    "social_dev_known_tokens_equal_initial": 151
+  },
+  "encoded_collisions": {
+    "different_label_identical_encoded_groups": 13,
+    "affected_dev_rows": 103,
+    "affected_social_rows": 49,
+    "unavoidable_all_class_errors_for_identical_inputs": 48
+  },
+  "no_unk_examples": [
+    {
+      "index": 27,
+      "guid": "ynat-v1_dev_00027",
+      "tokens": "2021년 삼성디스플레이 정기 임원 인사",
+      "true_id": 2,
+      "pred_id": 2,
+      "correct": true,
+      "unk_count": 0,
+      "token_count": 5,
+      "probabilities": [
+        0.0551463,
+        0.0514411,
+        0.4102982,
+        0.131274,
+        0.0380866,
+        0.0040809,
+        0.3096728
+      ]
+    },
+    {
+      "index": 331,
+      "guid": "ynat-v1_dev_00331",
+      "tokens": "충북소식 도 청년 일자리 창출 우수기업 최대 3천만원 지원",
+      "true_id": 2,
+      "pred_id": 2,
+      "correct": true,
+      "unk_count": 0,
+      "token_count": 9,
+      "probabilities": [
+        0.2324548,
+        0.2545677,
+        0.4327936,
+        0.0709633,
+        0.0061966,
+        0.0007037,
+        0.0023204
+      ]
+    },
+    {
+      "index": 570,
+      "guid": "ynat-v1_dev_00570",
+      "tokens": "선서하는 한국은행 신입 직원들",
+      "true_id": 2,
+      "pred_id": 2,
+      "correct": true,
+      "unk_count": 0,
+      "token_count": 4,
+      "probabilities": [
+        0.0172119,
+        0.1786678,
+        0.7339397,
+        0.0088546,
+        0.0055577,
+        0.0010361,
+        0.054732
+      ]
+    },
+    {
+      "index": 155,
+      "guid": "ynat-v1_dev_00155",
+      "tokens": "광주교육청 스쿨 미투 TF 운영 보고회 27일 개최",
+      "true_id": 2,
+      "pred_id": 3,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 8,
+      "probabilities": [
+        0.0918767,
+        0.0182851,
+        0.3664561,
+        0.3804943,
+        0.1061357,
+        0.0248896,
+        0.0118625
+      ]
+    },
+    {
+      "index": 541,
+      "guid": "ynat-v1_dev_00541",
+      "tokens": "경기 광주시장 망신주기 논란 나홀로 TF 연내 폐지",
+      "true_id": 2,
+      "pred_id": 3,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 8,
+      "probabilities": [
+        0.0051374,
+        0.1456685,
+        0.1714881,
+        0.60379,
+        0.0181392,
+        0.0501809,
+        0.005596
+      ]
+    },
+    {
+      "index": 880,
+      "guid": "ynat-v1_dev_00880",
+      "tokens": "눈물 흘리는 고 김용균 씨 어머니",
+      "true_id": 2,
+      "pred_id": 3,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 6,
+      "probabilities": [
+        0.0234769,
+        0.0066292,
+        0.1056033,
+        0.7877403,
+        0.0182097,
+        0.0550769,
+        0.0032637
+      ]
+    },
+    {
+      "index": 160,
+      "guid": "ynat-v1_dev_00160",
+      "tokens": "연대 감사 결과에 학생들 분노",
+      "true_id": 2,
+      "pred_id": 6,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 5,
+      "probabilities": [
+        0.0039218,
+        0.0041641,
+        0.2412268,
+        0.0160344,
+        0.0016785,
+        0.0024532,
+        0.7305213
+      ]
+    },
+    {
+      "index": 318,
+      "guid": "ynat-v1_dev_00318",
+      "tokens": "법정 향하는 정경심",
+      "true_id": 2,
+      "pred_id": 6,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 3,
+      "probabilities": [
+        0.000836,
+        0.0020486,
+        0.1334765,
+        0.0032982,
+        0.0015226,
+        0.0012303,
+        0.8575879
+      ]
+    },
+    {
+      "index": 1619,
+      "guid": "ynat-v1_dev_01619",
+      "tokens": "과로사 방지대책 합의문 발표",
+      "true_id": 2,
+      "pred_id": 6,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 4,
+      "probabilities": [
+        0.0184771,
+        0.0369342,
+        0.2796969,
+        0.0440486,
+        0.0136815,
+        0.0099296,
+        0.5972322
+      ]
+    },
+    {
+      "index": 1629,
+      "guid": "ynat-v1_dev_01629",
+      "tokens": "시민단체 방정오 전 TV조선 대표 배임 혐의로 고발",
+      "true_id": 2,
+      "pred_id": 4,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 8,
+      "probabilities": [
+        0.0071307,
+        0.0142147,
+        0.3104104,
+        0.0098485,
+        0.6243694,
+        0.0088799,
+        0.0251465
+      ]
+    },
+    {
+      "index": 4409,
+      "guid": "ynat-v1_dev_04409",
+      "tokens": "전남대 美 국무부 위탁 한국어교육 프로그램 온라인 운영",
+      "true_id": 2,
+      "pred_id": 4,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 8,
+      "probabilities": [
+        0.0049769,
+        0.0224826,
+        0.014478,
+        0.0076194,
+        0.9341257,
+        0.0015045,
+        0.0148129
+      ]
+    },
+    {
+      "index": 4571,
+      "guid": "ynat-v1_dev_04571",
+      "tokens": "해고 금지 고용 보장 촉구하는 참석자들",
+      "true_id": 2,
+      "pred_id": 4,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 6,
+      "probabilities": [
+        0.0095655,
+        0.0435041,
+        0.2160017,
+        0.0308901,
+        0.5613301,
+        0.0082563,
+        0.1304521
+      ]
+    },
+    {
+      "index": 478,
+      "guid": "ynat-v1_dev_00478",
+      "tokens": "손 소독하는 이재갑 장관",
+      "true_id": 2,
+      "pred_id": 1,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 4,
+      "probabilities": [
+        0.008852,
+        0.5119548,
+        0.200568,
+        0.0989693,
+        0.0511291,
+        0.0182625,
+        0.1102644
+      ]
+    },
+    {
+      "index": 713,
+      "guid": "ynat-v1_dev_00713",
+      "tokens": "현대모비스 직원 아이디어 포털 열어",
+      "true_id": 2,
+      "pred_id": 1,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 5,
+      "probabilities": [
+        0.0103653,
+        0.7757357,
+        0.1994998,
+        0.0092888,
+        0.0005604,
+        0.0032433,
+        0.0013066
+      ]
+    },
+    {
+      "index": 716,
+      "guid": "ynat-v1_dev_00716",
+      "tokens": "2021년도 최저임금 심의 시작",
+      "true_id": 2,
+      "pred_id": 1,
+      "correct": false,
+      "unk_count": 0,
+      "token_count": 4,
+      "probabilities": [
+        0.1023745,
+        0.3985578,
+        0.3165191,
+        0.0986457,
+        0.0079674,
+        0.0059132,
+        0.0700223
+      ]
+    }
+  ],
+  "other_saved_models_social_metrics": [
+    {
+      "model": "A",
+      "precision": 0.72,
+      "recall": 0.32099432585787624,
+      "f1": 0.4440291534292656
+    },
+    {
+      "model": "B",
+      "precision": 0.7207911683532658,
+      "recall": 0.42339908132937043,
+      "f1": 0.5334468085106382
+    },
+    {
+      "model": "C",
+      "precision": 0.7049102927289896,
+      "recall": 0.4034044852742502,
+      "f1": 0.5131465887609555
+    }
+  ],
+  "limits": [
+    "Descriptive associations are not isolated causal effects. Class proportions alone do not cause or explain a class recall change.",
+    "Exact token cohorts are exploratory and overlap; they do not measure exhaustive topics or variants.",
+    "Train accuracy is in-sample; validation selected this checkpoint; Dev has already been inspected.",
+    "Original raw titles and preprocessing source are absent from the input bundle. UNK words cannot be reconstructed.",
+    "No input reaches width16, but earlier preprocessing loss cannot be excluded from supplied arrays."
+  ],
+  "checks": {
+    "manifest_7_hashes_match": true,
+    "dev_saved_confusion_reproduced": true,
+    "val_selection_metric_reproduced": true,
+    "sklearn_crosscheck_all_splits": true,
+    "model_parameters_unchanged": true,
+    "protected_hashes_before": {
+      "YNAT_전처리_확인자료/outputs/vocab.tsv": "ae35fb7498e34e17ea880fd6075110eb833e789d8dddcfb31655e168c7c84939",
+      "YNAT_전처리_확인자료/outputs/label2id.json": "14a2c00533c8acf146bcce05120aff9212f064064661204e0905cd9aae5a810e",
+      "YNAT_전처리_확인자료/outputs/split_train_guids.txt": "3d705261f8641b33d30085c8b9c5514318d45be8caa20db765796f5871d4ce96",
+      "YNAT_전처리_확인자료/outputs/split_val_guids.txt": "7ccbc22de9e4c02f453a27fc95a87f0492ed3b7970e8ee7a1f84c6f52ae61b05",
+      "YNAT_전처리_확인자료/outputs/ynat_inputs_train.npz": "72d5e3b9f85a14f1e71bd3e90701aaef1b8a26f1e381bf1d618f5901cdf19c22",
+      "YNAT_전처리_확인자료/outputs/ynat_inputs_val.npz": "448ab5d42d648c2279cae8f4eee1ffc829417c657640fc10f6de3ecc2176d21b",
+      "YNAT_전처리_확인자료/outputs/ynat_inputs_dev.npz": "c29591378235de53b1b64dee74572d0e4e7b404114a9ed29a420e58524225033",
+      "output/ynat_train_20261108_000742_348028/models/B.npz": "61df7e2edb07f98cc537f1032ad4241b99b7184842761b26dbc0c298714d45c9",
+      "output/ynat_train_20261108_000742_348028/cbow/cbow_vectors.npz": "1189e7d492979a78e3fdb1d6bbd0404399a80030928d74363146785fb8e55c77",
+      "output/ynat_train_20261108_000742_348028/final_metrics.json": "4e518faa07adb5caa03036caf3bffbe67842e458b1b6c08508a6534db35ea0c5",
+      "output/ynat_prediction_review_20261108/predictions.json": "ad49f4600054fdc3ad81eadba847dc5b439688d34eaba47c1340d0619bddeead"
+    },
+    "protected_files_unchanged": true,
+    "diagnostic_command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR=\"$PWD/.cloud-backup/.run/matplotlib\" XDG_CACHE_HOME=\"$PWD/.cloud-backup/.run/cache\" .venv/bin/python -B .cloud-backup/.run/analyze_social_errors.py",
+    "diagnostic_exit_code": 0,
+    "new_training_performed": false,
+    "dev_inference_performed_in_this_diagnosis": false,
+    "model_selection_performed": false
+  },
+  "training_social_wrong_sample": {
+    "selection": "12 incorrect social train rows sampled without replacement with numpy.default_rng(42); not representative estimates of error types.",
+    "rows": [
+      {
+        "guid": "ynat-v1_train_02511",
+        "tokens": "병역논란에 머리 숙인 정운찬 KBO 총재…해법은 오락가락",
+        "label": "사회",
+        "predicted": "스포츠",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_25342",
+        "tokens": "고령층비고령층 스마트 격차 극심",
+        "label": "사회",
+        "predicted": "IT과학",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_15236",
+        "tokens": "고개 들지 못하는 부산버스운송조합 이사장",
+        "label": "사회",
+        "predicted": "생활문화",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_24780",
+        "tokens": "이정대 KBL 신임 총재 7월 2일 취임식",
+        "label": "사회",
+        "predicted": "스포츠",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_13019",
+        "tokens": "ICT 분야 협력 강화…정보통신방송 장관회의 개최",
+        "label": "사회",
+        "predicted": "IT과학",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_33387",
+        "tokens": "삼성 갤노트7 교환·환불 계속 진행…사실상 거의 회수",
+        "label": "사회",
+        "predicted": "IT과학",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_16746",
+        "tokens": "조배숙 대표 625 참전 용사들 문제 해결에 최선을 다하겠다",
+        "label": "사회",
+        "predicted": "정치",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_33973",
+        "tokens": "음란행위 등 물의 BJ 온라인서 영구 퇴출해야",
+        "label": "사회",
+        "predicted": "세계",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_09651",
+        "tokens": "작년 하반기 휴대전화 스팸 음성은 증가하고 문자는 감소",
+        "label": "사회",
+        "predicted": "경제",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_02800",
+        "tokens": "부산서 사살된 멧돼지",
+        "label": "사회",
+        "predicted": "생활문화",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_24853",
+        "tokens": "조선 협력사 살려주세요…최저임금 하향·세금감면 요구",
+        "label": "사회",
+        "predicted": "경제",
+        "original_title": false
+      },
+      {
+        "guid": "ynat-v1_train_00587",
+        "tokens": "특검 靑 주사아줌마 신원 추적…백선생 제보도종합",
+        "label": "사회",
+        "predicted": "정치",
+        "original_title": false
+      }
+    ]
+  },
+  "training_representation_by_class": [
+    {
+      "label": "IT과학",
+      "singleton_token_share": 0.22008881505383215,
+      "frequency_le2_token_share": 0.2968275773936935,
+      "length_lt5_share": 0.06092124814264487
+    },
+    {
+      "label": "경제",
+      "singleton_token_share": 0.23612907017750087,
+      "frequency_le2_token_share": 0.3107147055366169,
+      "length_lt5_share": 0.08136578278241918
+    },
+    {
+      "label": "사회",
+      "singleton_token_share": 0.26066186651896983,
+      "frequency_le2_token_share": 0.3521185267238992,
+      "length_lt5_share": 0.12424242424242424
+    },
+    {
+      "label": "생활문화",
+      "singleton_token_share": 0.2795723237935267,
+      "frequency_le2_token_share": 0.3724077782802507,
+      "length_lt5_share": 0.178516228748068
+    },
+    {
+      "label": "세계",
+      "singleton_token_share": 0.21975968935453147,
+      "frequency_le2_token_share": 0.2966884020807385,
+      "length_lt5_share": 0.01014957264957265
+    },
+    {
+      "label": "스포츠",
+      "singleton_token_share": 0.19807138333299282,
+      "frequency_le2_token_share": 0.2680245980346089,
+      "length_lt5_share": 0.020378874856486796
+    },
+    {
+      "label": "정치",
+      "singleton_token_share": 0.24700467224869316,
+      "frequency_le2_token_share": 0.32754313734560764,
+      "length_lt5_share": 0.09049841891281434
+    }
+  ],
+  "main_interpretation": {
+    "observed": "Social recall was already low on training (50.54%) and internal validation (39.77%); official Dev is 42.34%, not a further decline in class recall from internal validation.",
+    "supported_explanations": [
+      "Insufficient discrimination of the broad social label is visible even in training and in zero-UNK inputs; sampled provided social labels overlap semantically with sports, IT, politics and economics.",
+      "Exact-token coverage and label associations differ for some evaluation topics; class-prior shift alone does not explain social recall.",
+      "High UNK inputs have lower recall within length bands; all UNK words share an untrained initial vector, but this is not the sole reason."
+    ],
+    "unproven": [
+      "The fraction of errors caused by each factor has not been isolated.",
+      "Possible annotation mistakes require original titles and label criteria; they are not established by token inspection."
+    ]
+  }
+}

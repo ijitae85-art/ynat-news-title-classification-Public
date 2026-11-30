@@ -1,0 +1,25 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>YNAT 학습·평가 결과</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:16px/1.65 system-ui,sans-serif;color:#17343b;background:#fafbfc}h1{font-size:30px}table{border-collapse:collapse;width:100%;background:white}td,th{border:1px solid #d6dfe2;padding:9px;text-align:left}img{max-width:100%;height:auto}code{overflow-wrap:anywhere}a{color:#006d77}.note{padding:16px;background:#eaf4f5;border-radius:8px}</style>
+<h1>YNAT 전체 학습·최종 평가 결과</h1>
+<p>새 Cloud 환경에서 실제 입력을 사용한 단일 seed(42) 기준 실행입니다. 소량 실행·전체 학습·체크포인트 재로딩·최종 평가가 완료됐습니다.</p>
+<p><b>Dev 평가 전에 내부 검증 Macro-F1로 선택한 모델: B</b>. 아래 세 모델의 Dev 비교 결과는 사전에 확정된 체크포인트에 대한 평가이며, Dev 결과로 재학습하거나 모델을 다시 선택하지 않았습니다.</p>
+<table><tr><th>모델</th><th>선택 에포크</th><th>검증 Macro-F1</th><th>Dev 정확도</th><th>Dev Macro-F1</th><th>분류 학습 시간</th></tr>
+<tr><td>A</td><td>6</td><td>0.6552</td><td>51.55%</td><td>0.5422</td><td>4.5초</td></tr>
+<tr><td>B</td><td>15</td><td>0.7097</td><td>57.47%</td><td>0.5944</td><td>147.5초</td></tr>
+<tr><td>C</td><td>7</td><td>0.6965</td><td>56.34%</td><td>0.5851</td><td>88.1초</td></tr>
+</table><p>A: 평균 벡터 / B: LSTM / C: LSTM+Attention. 모두 같은 CBOW 벡터를 고정해 사용했습니다.</p>
+<img src='training_and_evaluation.png' alt='학습 손실과 검증, Dev 성능 비교'>
+<h2>입력과 실행 조건</h2>
+<p>어휘 89,434개, train 41,110건, 내부 val 4,568건, 공식 Dev 9,107건. 원본 사전 ID·파일·분할을 유지했고 GUID 교차 중복은 0입니다. CBOW 차원100/윈도2/부정후보5/5에포크, 분류기 최대20에포크/patience3, Adam lr0.001, clip5, seed42입니다. Python3.13.9, NumPy2.3.5, BLAS1스레드를 사용했습니다.</p>
+<p>CBOW 문맥 예제 108,605개, CBOW 학습 시간 1503.8초.</p>
+<div class='note'><b>해석상 제한</b><p>train UNK=0으로 UNK 벡터는 CBOW 학습을 받지 않았습니다. val 토큰의 23.24%, Dev 토큰의 37.32%가 UNK입니다. 단일 seed와 기본 설정의 결과이며, 반복 실험·튜닝을 거친 최적 성능으로 해석하지 않습니다.</p></div>
+<h2>혼동행렬</h2><p>행은 정답, 열은 예측입니다. 색상은 각 정답 클래스 안의 비율, 숫자는 건수입니다.</p><img src='confusion_matrices.png' alt='A B C 모델의 Dev 혼동행렬'>
+<h2>재현·후속 실행</h2><p>source_snapshot에 실제 실행 코드 사본을 보존했습니다. 원본 입력 7개는 input_transfer_manifest.json의 경로/해시와 일치해야 합니다. cbow/cbow_vectors.npz와 models/A.npz, B.npz, C.npz는 사전/입력 해시에 연결된 저장 모델입니다.</p><p>전체 원본 입력 ZIP은 복원 브랜치 recovery/ynat-inputs-20261107의 커밋 3e8ea80fa3e5e57ede05e0678de53920058189a7에 보존돼 있습니다. 이번 학습 결과와 로컬 변경은 GitHub에 업로드하지 않았습니다.</p><ul>
+<li><a href='final_metrics.json'>final_metrics.json</a></li>
+<li><a href='models/validation_comparison.json'>models/validation_comparison.json</a></li>
+<li><a href='workflow_result.json'>workflow_result.json</a></li>
+<li><a href='evaluation_execution.json'>evaluation_execution.json</a></li>
+<li><a href='selection_before_dev.json'>selection_before_dev.json</a></li>
+<li><a href='postrun_integrity.json'>postrun_integrity.json</a></li>
+<li><a href='model_comparison.csv'>model_comparison.csv</a></li>
+<li><a href='artifact_manifest.json'>artifact_manifest.json</a></li>
+</ul></html>

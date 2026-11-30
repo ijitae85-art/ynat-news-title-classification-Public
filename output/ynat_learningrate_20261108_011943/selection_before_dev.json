@@ -1,0 +1,9 @@
+{
+  "model": "B",
+  "recipe": {
+    "id": "baseline",
+    "word_dropout": 0.0,
+    "train_unk": false
+  },
+  "reason": "No improvement confirmed on internal validation; retain baseline."
+}

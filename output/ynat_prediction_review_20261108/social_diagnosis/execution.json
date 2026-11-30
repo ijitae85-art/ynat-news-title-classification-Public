@@ -1,0 +1,14 @@
+{
+  "recorded_at_kst": "2026-11-08T03:43:23.701859+09:00",
+  "commands": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR=\"$PWD/.cloud-backup/.run/matplotlib\" XDG_CACHE_HOME=\"$PWD/.cloud-backup/.run/cache\" .venv/bin/python -B .cloud-backup/.run/analyze_social_errors.py",
+      "exit_code": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR=\"$PWD/.cloud-backup/.run/matplotlib\" XDG_CACHE_HOME=\"$PWD/.cloud-backup/.run/cache\" .venv/bin/python -B output/ynat_prediction_review_20261108/social_diagnosis/finalize_analysis.py",
+      "exit_code": 0
+    }
+  ],
+  "evidence": "Actual exec_command/write_stdin completion results. Fixed-checkpoint train/val inference; existing Dev predictions reused. No fitting or model selection."
+}

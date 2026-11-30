@@ -1,0 +1,7107 @@
+[
+  {
+    "token": "등",
+    "train_social_docs": 95,
+    "train_other_docs": 501,
+    "val_social_docs": 10,
+    "dev_social_docs": 113,
+    "dev_social_correct": 52,
+    "dev_social_accuracy": 0.46017699115044247,
+    "train_social_per_1000": 20.562770562770563,
+    "dev_social_per_1000": 30.53228857065658,
+    "train_by_label": [
+      77,
+      112,
+      95,
+      63,
+      99,
+      63,
+      87
+    ],
+    "dev_social_predictions": [
+      8,
+      10,
+      52,
+      19,
+      7,
+      9,
+      8
+    ]
+  },
+  {
+    "token": "게시판",
+    "train_social_docs": 236,
+    "train_other_docs": 455,
+    "val_social_docs": 19,
+    "dev_social_docs": 108,
+    "dev_social_correct": 89,
+    "dev_social_accuracy": 0.8240740740740741,
+    "train_social_per_1000": 51.082251082251084,
+    "dev_social_per_1000": 29.181302350716024,
+    "train_by_label": [
+      169,
+      152,
+      236,
+      110,
+      4,
+      11,
+      9
+    ],
+    "dev_social_predictions": [
+      4,
+      4,
+      89,
+      10,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "지원",
+    "train_social_docs": 46,
+    "train_other_docs": 149,
+    "val_social_docs": 5,
+    "dev_social_docs": 93,
+    "dev_social_correct": 72,
+    "dev_social_accuracy": 0.7741935483870968,
+    "train_social_per_1000": 9.956709956709958,
+    "dev_social_per_1000": 25.128343690894354,
+    "train_by_label": [
+      34,
+      38,
+      46,
+      11,
+      31,
+      11,
+      24
+    ],
+    "dev_social_predictions": [
+      4,
+      5,
+      72,
+      7,
+      2,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "온라인",
+    "train_social_docs": 7,
+    "train_other_docs": 31,
+    "val_social_docs": 2,
+    "dev_social_docs": 68,
+    "dev_social_correct": 33,
+    "dev_social_accuracy": 0.4852941176470588,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 18.37341259119157,
+    "train_by_label": [
+      8,
+      10,
+      7,
+      3,
+      4,
+      3,
+      3
+    ],
+    "dev_social_predictions": [
+      9,
+      4,
+      33,
+      17,
+      3,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "수능",
+    "train_social_docs": 2,
+    "train_other_docs": 5,
+    "val_social_docs": 0,
+    "dev_social_docs": 67,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.08955223880597014,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 18.10321534720346,
+    "train_by_label": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      1,
+      5,
+      6,
+      46,
+      5,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "전",
+    "train_social_docs": 52,
+    "train_other_docs": 273,
+    "val_social_docs": 7,
+    "dev_social_docs": 64,
+    "dev_social_correct": 41,
+    "dev_social_accuracy": 0.640625,
+    "train_social_per_1000": 11.255411255411255,
+    "dev_social_per_1000": 17.292623615239126,
+    "train_by_label": [
+      22,
+      22,
+      52,
+      22,
+      97,
+      63,
+      47
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      41,
+      7,
+      11,
+      1,
+      2
+    ]
+  },
+  {
+    "token": "학교",
+    "train_social_docs": 10,
+    "train_other_docs": 8,
+    "val_social_docs": 0,
+    "dev_social_docs": 57,
+    "dev_social_correct": 37,
+    "dev_social_accuracy": 0.6491228070175439,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 15.401242907322345,
+    "train_by_label": [
+      1,
+      0,
+      10,
+      0,
+      5,
+      2,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      37,
+      6,
+      11,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "민주노총",
+    "train_social_docs": 6,
+    "train_other_docs": 3,
+    "val_social_docs": 0,
+    "dev_social_docs": 56,
+    "dev_social_correct": 23,
+    "dev_social_accuracy": 0.4107142857142857,
+    "train_social_per_1000": 1.2987012987012987,
+    "dev_social_per_1000": 15.131045663334234,
+    "train_by_label": [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      23,
+      13,
+      5,
+      0,
+      14
+    ]
+  },
+  {
+    "token": "부산",
+    "train_social_docs": 24,
+    "train_other_docs": 75,
+    "val_social_docs": 3,
+    "dev_social_docs": 51,
+    "dev_social_correct": 24,
+    "dev_social_accuracy": 0.47058823529411764,
+    "train_social_per_1000": 5.194805194805195,
+    "dev_social_per_1000": 13.780059443393677,
+    "train_by_label": [
+      2,
+      9,
+      24,
+      41,
+      2,
+      14,
+      7
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      24,
+      20,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "서울",
+    "train_social_docs": 22,
+    "train_other_docs": 170,
+    "val_social_docs": 3,
+    "dev_social_docs": 49,
+    "dev_social_correct": 23,
+    "dev_social_accuracy": 0.46938775510204084,
+    "train_social_per_1000": 4.761904761904762,
+    "dev_social_per_1000": 13.239664955417455,
+    "train_by_label": [
+      11,
+      64,
+      22,
+      71,
+      2,
+      17,
+      5
+    ],
+    "dev_social_predictions": [
+      1,
+      5,
+      23,
+      16,
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "token": "학생",
+    "train_social_docs": 5,
+    "train_other_docs": 9,
+    "val_social_docs": 1,
+    "dev_social_docs": 49,
+    "dev_social_correct": 29,
+    "dev_social_accuracy": 0.5918367346938775,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 13.239664955417455,
+    "train_by_label": [
+      1,
+      0,
+      5,
+      0,
+      7,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      29,
+      6,
+      7,
+      1,
+      3
+    ]
+  },
+  {
+    "token": "일자리",
+    "train_social_docs": 24,
+    "train_other_docs": 25,
+    "val_social_docs": 4,
+    "dev_social_docs": 44,
+    "dev_social_correct": 35,
+    "dev_social_accuracy": 0.7954545454545454,
+    "train_social_per_1000": 5.194805194805195,
+    "dev_social_per_1000": 11.888678735476898,
+    "train_by_label": [
+      3,
+      5,
+      24,
+      1,
+      5,
+      0,
+      11
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      35,
+      7,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "첫",
+    "train_social_docs": 65,
+    "train_other_docs": 850,
+    "val_social_docs": 8,
+    "dev_social_docs": 44,
+    "dev_social_correct": 14,
+    "dev_social_accuracy": 0.3181818181818182,
+    "train_social_per_1000": 14.069264069264069,
+    "dev_social_per_1000": 11.888678735476898,
+    "train_by_label": [
+      135,
+      64,
+      65,
+      84,
+      155,
+      308,
+      104
+    ],
+    "dev_social_predictions": [
+      1,
+      6,
+      14,
+      11,
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "token": "교수",
+    "train_social_docs": 17,
+    "train_other_docs": 9,
+    "val_social_docs": 1,
+    "dev_social_docs": 43,
+    "dev_social_correct": 33,
+    "dev_social_accuracy": 0.7674418604651163,
+    "train_social_per_1000": 3.6796536796536796,
+    "dev_social_per_1000": 11.618481491488787,
+    "train_by_label": [
+      0,
+      1,
+      17,
+      5,
+      3,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      33,
+      3,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "기자회견",
+    "train_social_docs": 12,
+    "train_other_docs": 15,
+    "val_social_docs": 1,
+    "dev_social_docs": 43,
+    "dev_social_correct": 25,
+    "dev_social_accuracy": 0.5813953488372093,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 11.618481491488787,
+    "train_by_label": [
+      0,
+      1,
+      12,
+      3,
+      2,
+      3,
+      6
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      25,
+      2,
+      8,
+      1,
+      4
+    ]
+  },
+  {
+    "token": "전국",
+    "train_social_docs": 19,
+    "train_other_docs": 183,
+    "val_social_docs": 1,
+    "dev_social_docs": 42,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.09523809523809523,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 11.348284247500676,
+    "train_by_label": [
+      20,
+      26,
+      19,
+      128,
+      2,
+      4,
+      3
+    ],
+    "dev_social_predictions": [
+      4,
+      9,
+      4,
+      14,
+      1,
+      2,
+      8
+    ]
+  },
+  {
+    "token": "중",
+    "train_social_docs": 42,
+    "train_other_docs": 239,
+    "val_social_docs": 3,
+    "dev_social_docs": 42,
+    "dev_social_correct": 24,
+    "dev_social_accuracy": 0.5714285714285714,
+    "train_social_per_1000": 9.090909090909092,
+    "dev_social_per_1000": 11.348284247500676,
+    "train_by_label": [
+      41,
+      49,
+      42,
+      11,
+      64,
+      48,
+      26
+    ],
+    "dev_social_predictions": [
+      4,
+      3,
+      24,
+      0,
+      7,
+      2,
+      2
+    ]
+  },
+  {
+    "token": "KBS",
+    "train_social_docs": 81,
+    "train_other_docs": 10,
+    "val_social_docs": 13,
+    "dev_social_docs": 41,
+    "dev_social_correct": 40,
+    "dev_social_accuracy": 0.975609756097561,
+    "train_social_per_1000": 17.532467532467532,
+    "dev_social_per_1000": 11.078087003512564,
+    "train_by_label": [
+      0,
+      0,
+      81,
+      7,
+      1,
+      1,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "모집",
+    "train_social_docs": 41,
+    "train_other_docs": 44,
+    "val_social_docs": 2,
+    "dev_social_docs": 41,
+    "dev_social_correct": 34,
+    "dev_social_accuracy": 0.8292682926829268,
+    "train_social_per_1000": 8.874458874458874,
+    "dev_social_per_1000": 11.078087003512564,
+    "train_by_label": [
+      12,
+      16,
+      41,
+      6,
+      1,
+      8,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      34,
+      5,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "촉구",
+    "train_social_docs": 26,
+    "train_other_docs": 92,
+    "val_social_docs": 4,
+    "dev_social_docs": 41,
+    "dev_social_correct": 32,
+    "dev_social_accuracy": 0.7804878048780488,
+    "train_social_per_1000": 5.627705627705628,
+    "dev_social_per_1000": 11.078087003512564,
+    "train_by_label": [
+      1,
+      1,
+      26,
+      0,
+      53,
+      3,
+      34
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      32,
+      0,
+      4,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "그래픽",
+    "train_social_docs": 33,
+    "train_other_docs": 264,
+    "val_social_docs": 5,
+    "dev_social_docs": 40,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 7.142857142857143,
+    "dev_social_per_1000": 10.807889759524453,
+    "train_by_label": [
+      37,
+      120,
+      33,
+      17,
+      6,
+      42,
+      42
+    ],
+    "dev_social_predictions": [
+      0,
+      20,
+      10,
+      3,
+      0,
+      1,
+      6
+    ]
+  },
+  {
+    "token": "노동자",
+    "train_social_docs": 3,
+    "train_other_docs": 9,
+    "val_social_docs": 0,
+    "dev_social_docs": 40,
+    "dev_social_correct": 27,
+    "dev_social_accuracy": 0.675,
+    "train_social_per_1000": 0.6493506493506493,
+    "dev_social_per_1000": 10.807889759524453,
+    "train_by_label": [
+      0,
+      0,
+      3,
+      0,
+      4,
+      0,
+      5
+    ],
+    "dev_social_predictions": [
+      2,
+      1,
+      27,
+      5,
+      4,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "노조",
+    "train_social_docs": 23,
+    "train_other_docs": 4,
+    "val_social_docs": 2,
+    "dev_social_docs": 38,
+    "dev_social_correct": 24,
+    "dev_social_accuracy": 0.631578947368421,
+    "train_social_per_1000": 4.978354978354979,
+    "dev_social_per_1000": 10.26749527154823,
+    "train_by_label": [
+      0,
+      3,
+      23,
+      0,
+      1,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      3,
+      24,
+      5,
+      3,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "관련",
+    "train_social_docs": 27,
+    "train_other_docs": 97,
+    "val_social_docs": 1,
+    "dev_social_docs": 36,
+    "dev_social_correct": 26,
+    "dev_social_accuracy": 0.7222222222222222,
+    "train_social_per_1000": 5.8441558441558445,
+    "dev_social_per_1000": 9.727100783572007,
+    "train_by_label": [
+      14,
+      14,
+      27,
+      4,
+      38,
+      4,
+      23
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      26,
+      0,
+      6,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "올해",
+    "train_social_docs": 24,
+    "train_other_docs": 272,
+    "val_social_docs": 4,
+    "dev_social_docs": 36,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.19444444444444445,
+    "train_social_per_1000": 5.194805194805195,
+    "dev_social_per_1000": 9.727100783572007,
+    "train_by_label": [
+      47,
+      105,
+      24,
+      51,
+      31,
+      24,
+      14
+    ],
+    "dev_social_predictions": [
+      2,
+      9,
+      7,
+      12,
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "token": "교사",
+    "train_social_docs": 4,
+    "train_other_docs": 4,
+    "val_social_docs": 0,
+    "dev_social_docs": 35,
+    "dev_social_correct": 17,
+    "dev_social_accuracy": 0.4857142857142857,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 9.456903539583896,
+    "train_by_label": [
+      0,
+      0,
+      4,
+      2,
+      2,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      17,
+      5,
+      5,
+      2,
+      4
+    ]
+  },
+  {
+    "token": "수업",
+    "train_social_docs": 1,
+    "train_other_docs": 5,
+    "val_social_docs": 0,
+    "dev_social_docs": 35,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.3142857142857143,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 9.456903539583896,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    "dev_social_predictions": [
+      5,
+      1,
+      11,
+      11,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "token": "전교조",
+    "train_social_docs": 1,
+    "train_other_docs": 3,
+    "val_social_docs": 1,
+    "dev_social_docs": 35,
+    "dev_social_correct": 16,
+    "dev_social_accuracy": 0.45714285714285713,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 9.456903539583896,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      16,
+      4,
+      5,
+      0,
+      7
+    ]
+  },
+  {
+    "token": "광주",
+    "train_social_docs": 17,
+    "train_other_docs": 31,
+    "val_social_docs": 1,
+    "dev_social_docs": 34,
+    "dev_social_correct": 29,
+    "dev_social_accuracy": 0.8529411764705882,
+    "train_social_per_1000": 3.6796536796536796,
+    "dev_social_per_1000": 9.186706295595785,
+    "train_by_label": [
+      0,
+      0,
+      17,
+      7,
+      1,
+      12,
+      11
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      29,
+      4,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "대표",
+    "train_social_docs": 25,
+    "train_other_docs": 138,
+    "val_social_docs": 5,
+    "dev_social_docs": 34,
+    "dev_social_correct": 15,
+    "dev_social_accuracy": 0.4411764705882353,
+    "train_social_per_1000": 5.411255411255412,
+    "dev_social_per_1000": 9.186706295595785,
+    "train_by_label": [
+      7,
+      11,
+      25,
+      11,
+      22,
+      14,
+      73
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      15,
+      1,
+      1,
+      1,
+      15
+    ]
+  },
+  {
+    "token": "신임",
+    "train_social_docs": 35,
+    "train_other_docs": 54,
+    "val_social_docs": 3,
+    "dev_social_docs": 34,
+    "dev_social_correct": 31,
+    "dev_social_accuracy": 0.9117647058823529,
+    "train_social_per_1000": 7.575757575757576,
+    "dev_social_per_1000": 9.186706295595785,
+    "train_by_label": [
+      1,
+      8,
+      35,
+      4,
+      9,
+      7,
+      25
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      31,
+      0,
+      0,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "확대",
+    "train_social_docs": 16,
+    "train_other_docs": 126,
+    "val_social_docs": 4,
+    "dev_social_docs": 34,
+    "dev_social_correct": 18,
+    "dev_social_accuracy": 0.5294117647058824,
+    "train_social_per_1000": 3.463203463203463,
+    "dev_social_per_1000": 9.186706295595785,
+    "train_by_label": [
+      42,
+      41,
+      16,
+      10,
+      17,
+      3,
+      13
+    ],
+    "dev_social_predictions": [
+      6,
+      6,
+      18,
+      3,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "운영",
+    "train_social_docs": 23,
+    "train_other_docs": 52,
+    "val_social_docs": 2,
+    "dev_social_docs": 33,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.09090909090909091,
+    "train_social_per_1000": 4.978354978354979,
+    "dev_social_per_1000": 8.916509051607674,
+    "train_by_label": [
+      18,
+      9,
+      23,
+      17,
+      1,
+      4,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      27,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "사장",
+    "train_social_docs": 97,
+    "train_other_docs": 37,
+    "val_social_docs": 10,
+    "dev_social_docs": 32,
+    "dev_social_correct": 26,
+    "dev_social_accuracy": 0.8125,
+    "train_social_per_1000": 20.995670995670995,
+    "dev_social_per_1000": 8.646311807619563,
+    "train_by_label": [
+      9,
+      18,
+      97,
+      3,
+      4,
+      1,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      4,
+      26,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "직원",
+    "train_social_docs": 17,
+    "train_other_docs": 25,
+    "val_social_docs": 2,
+    "dev_social_docs": 32,
+    "dev_social_correct": 16,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 3.6796536796536796,
+    "dev_social_per_1000": 8.646311807619563,
+    "train_by_label": [
+      2,
+      7,
+      17,
+      0,
+      15,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      16,
+      0,
+      10,
+      2,
+      1
+    ]
+  },
+  {
+    "token": "기자",
+    "train_social_docs": 26,
+    "train_other_docs": 19,
+    "val_social_docs": 1,
+    "dev_social_docs": 31,
+    "dev_social_correct": 28,
+    "dev_social_accuracy": 0.9032258064516129,
+    "train_social_per_1000": 5.627705627705628,
+    "dev_social_per_1000": 8.37611456363145,
+    "train_by_label": [
+      1,
+      0,
+      26,
+      1,
+      9,
+      5,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      28,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "선정",
+    "train_social_docs": 42,
+    "train_other_docs": 104,
+    "val_social_docs": 8,
+    "dev_social_docs": 31,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.3548387096774194,
+    "train_social_per_1000": 9.090909090909092,
+    "dev_social_per_1000": 8.37611456363145,
+    "train_by_label": [
+      28,
+      21,
+      42,
+      25,
+      1,
+      29,
+      0
+    ],
+    "dev_social_predictions": [
+      5,
+      4,
+      11,
+      11,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "개최",
+    "train_social_docs": 86,
+    "train_other_docs": 303,
+    "val_social_docs": 8,
+    "dev_social_docs": 30,
+    "dev_social_correct": 13,
+    "dev_social_accuracy": 0.43333333333333335,
+    "train_social_per_1000": 18.614718614718615,
+    "dev_social_per_1000": 8.10591731964334,
+    "train_by_label": [
+      62,
+      24,
+      86,
+      93,
+      40,
+      50,
+      34
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      13,
+      15,
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "대학",
+    "train_social_docs": 6,
+    "train_other_docs": 8,
+    "val_social_docs": 1,
+    "dev_social_docs": 30,
+    "dev_social_correct": 20,
+    "dev_social_accuracy": 0.6666666666666666,
+    "train_social_per_1000": 1.2987012987012987,
+    "dev_social_per_1000": 8.10591731964334,
+    "train_by_label": [
+      2,
+      0,
+      6,
+      0,
+      4,
+      2,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      20,
+      2,
+      5,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "추가",
+    "train_social_docs": 9,
+    "train_other_docs": 115,
+    "val_social_docs": 1,
+    "dev_social_docs": 30,
+    "dev_social_correct": 18,
+    "dev_social_accuracy": 0.6,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 8.10591731964334,
+    "train_by_label": [
+      35,
+      25,
+      9,
+      4,
+      32,
+      5,
+      14
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      18,
+      0,
+      7,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "개학",
+    "train_social_docs": 1,
+    "train_other_docs": 0,
+    "val_social_docs": 1,
+    "dev_social_docs": 28,
+    "dev_social_correct": 15,
+    "dev_social_accuracy": 0.5357142857142857,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 7.565522831667117,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      5,
+      15,
+      6,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "위원장",
+    "train_social_docs": 10,
+    "train_other_docs": 41,
+    "val_social_docs": 4,
+    "dev_social_docs": 28,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.10714285714285714,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 7.565522831667117,
+    "train_by_label": [
+      1,
+      1,
+      10,
+      0,
+      3,
+      3,
+      33
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      24
+    ]
+  },
+  {
+    "token": "유은혜",
+    "train_social_docs": 1,
+    "train_other_docs": 6,
+    "val_social_docs": 0,
+    "dev_social_docs": 28,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.17857142857142858,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 7.565522831667117,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      6
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      5,
+      2,
+      0,
+      0,
+      21
+    ]
+  },
+  {
+    "token": "채용",
+    "train_social_docs": 12,
+    "train_other_docs": 7,
+    "val_social_docs": 1,
+    "dev_social_docs": 28,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.39285714285714285,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 7.565522831667117,
+    "train_by_label": [
+      1,
+      4,
+      12,
+      0,
+      1,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      4,
+      6,
+      11,
+      4,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "동정",
+    "train_social_docs": 19,
+    "train_other_docs": 5,
+    "val_social_docs": 0,
+    "dev_social_docs": 27,
+    "dev_social_correct": 26,
+    "dev_social_accuracy": 0.9629629629629629,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 7.295325587679006,
+    "train_by_label": [
+      0,
+      1,
+      19,
+      0,
+      0,
+      0,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      26,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "만에",
+    "train_social_docs": 28,
+    "train_other_docs": 375,
+    "val_social_docs": 3,
+    "dev_social_docs": 27,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.3333333333333333,
+    "train_social_per_1000": 6.0606060606060606,
+    "dev_social_per_1000": 7.295325587679006,
+    "train_by_label": [
+      27,
+      98,
+      28,
+      29,
+      44,
+      163,
+      14
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      9,
+      13,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "비정규직",
+    "train_social_docs": 6,
+    "train_other_docs": 1,
+    "val_social_docs": 0,
+    "dev_social_docs": 27,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.3333333333333333,
+    "train_social_per_1000": 1.2987012987012987,
+    "dev_social_per_1000": 7.295325587679006,
+    "train_by_label": [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      9,
+      14,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "의혹",
+    "train_social_docs": 52,
+    "train_other_docs": 76,
+    "val_social_docs": 5,
+    "dev_social_docs": 27,
+    "dev_social_correct": 21,
+    "dev_social_accuracy": 0.7777777777777778,
+    "train_social_per_1000": 11.255411255411255,
+    "dev_social_per_1000": 7.295325587679006,
+    "train_by_label": [
+      1,
+      6,
+      52,
+      0,
+      28,
+      5,
+      36
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      21,
+      0,
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "파업",
+    "train_social_docs": 15,
+    "train_other_docs": 5,
+    "val_social_docs": 6,
+    "dev_social_docs": 27,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.37037037037037035,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 7.295325587679006,
+    "train_by_label": [
+      0,
+      1,
+      15,
+      0,
+      3,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      10,
+      9,
+      4,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "공무원",
+    "train_social_docs": 11,
+    "train_other_docs": 14,
+    "val_social_docs": 2,
+    "dev_social_docs": 26,
+    "dev_social_correct": 12,
+    "dev_social_accuracy": 0.46153846153846156,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 7.025128343690894,
+    "train_by_label": [
+      0,
+      0,
+      11,
+      0,
+      7,
+      0,
+      7
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      12,
+      0,
+      4,
+      2,
+      8
+    ]
+  },
+  {
+    "token": "극복",
+    "train_social_docs": 1,
+    "train_other_docs": 9,
+    "val_social_docs": 0,
+    "dev_social_docs": 26,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.3076923076923077,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 7.025128343690894,
+    "train_by_label": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      3,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      8,
+      5,
+      3,
+      2,
+      7
+    ]
+  },
+  {
+    "token": "기부",
+    "train_social_docs": 18,
+    "train_other_docs": 24,
+    "val_social_docs": 3,
+    "dev_social_docs": 26,
+    "dev_social_correct": 16,
+    "dev_social_accuracy": 0.6153846153846154,
+    "train_social_per_1000": 3.896103896103896,
+    "dev_social_per_1000": 7.025128343690894,
+    "train_by_label": [
+      0,
+      6,
+      18,
+      4,
+      2,
+      12,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      16,
+      5,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "서울시",
+    "train_social_docs": 14,
+    "train_other_docs": 11,
+    "val_social_docs": 1,
+    "dev_social_docs": 26,
+    "dev_social_correct": 21,
+    "dev_social_accuracy": 0.8076923076923077,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 7.025128343690894,
+    "train_by_label": [
+      1,
+      4,
+      14,
+      4,
+      0,
+      2,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      21,
+      3,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "이상",
+    "train_social_docs": 12,
+    "train_other_docs": 112,
+    "val_social_docs": 0,
+    "dev_social_docs": 26,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.3076923076923077,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 7.025128343690894,
+    "train_by_label": [
+      14,
+      22,
+      12,
+      24,
+      19,
+      18,
+      15
+    ],
+    "dev_social_predictions": [
+      0,
+      4,
+      8,
+      8,
+      4,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "인천",
+    "train_social_docs": 20,
+    "train_other_docs": 38,
+    "val_social_docs": 3,
+    "dev_social_docs": 26,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.4230769230769231,
+    "train_social_per_1000": 4.329004329004329,
+    "dev_social_per_1000": 7.025128343690894,
+    "train_by_label": [
+      2,
+      1,
+      20,
+      17,
+      0,
+      15,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      11,
+      9,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "token": "추진",
+    "train_social_docs": 33,
+    "train_other_docs": 170,
+    "val_social_docs": 5,
+    "dev_social_docs": 25,
+    "dev_social_correct": 17,
+    "dev_social_accuracy": 0.68,
+    "train_social_per_1000": 7.142857142857143,
+    "dev_social_per_1000": 6.754931099702783,
+    "train_by_label": [
+      30,
+      38,
+      33,
+      4,
+      52,
+      11,
+      35
+    ],
+    "dev_social_predictions": [
+      2,
+      2,
+      17,
+      0,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "회장",
+    "train_social_docs": 57,
+    "train_other_docs": 71,
+    "val_social_docs": 6,
+    "dev_social_docs": 25,
+    "dev_social_correct": 20,
+    "dev_social_accuracy": 0.8,
+    "train_social_per_1000": 12.337662337662337,
+    "dev_social_per_1000": 6.754931099702783,
+    "train_by_label": [
+      2,
+      35,
+      57,
+      2,
+      11,
+      16,
+      5
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      20,
+      3,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "교육",
+    "train_social_docs": 10,
+    "train_other_docs": 17,
+    "val_social_docs": 1,
+    "dev_social_docs": 24,
+    "dev_social_correct": 16,
+    "dev_social_accuracy": 0.6666666666666666,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 6.484733855714672,
+    "train_by_label": [
+      5,
+      3,
+      10,
+      2,
+      2,
+      2,
+      3
+    ],
+    "dev_social_predictions": [
+      6,
+      0,
+      16,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "선임",
+    "train_social_docs": 24,
+    "train_other_docs": 26,
+    "val_social_docs": 2,
+    "dev_social_docs": 24,
+    "dev_social_correct": 19,
+    "dev_social_accuracy": 0.7916666666666666,
+    "train_social_per_1000": 5.194805194805195,
+    "dev_social_per_1000": 6.484733855714672,
+    "train_by_label": [
+      2,
+      3,
+      24,
+      1,
+      2,
+      17,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      19,
+      1,
+      0,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "속보",
+    "train_social_docs": 1,
+    "train_other_docs": 16,
+    "val_social_docs": 0,
+    "dev_social_docs": 24,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.125,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 6.484733855714672,
+    "train_by_label": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      14
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      3,
+      2,
+      1,
+      0,
+      15
+    ]
+  },
+  {
+    "token": "신청",
+    "train_social_docs": 12,
+    "train_other_docs": 36,
+    "val_social_docs": 2,
+    "dev_social_docs": 24,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.125,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 6.484733855714672,
+    "train_by_label": [
+      1,
+      20,
+      12,
+      0,
+      7,
+      4,
+      4
+    ],
+    "dev_social_predictions": [
+      2,
+      6,
+      3,
+      12,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "협약",
+    "train_social_docs": 15,
+    "train_other_docs": 27,
+    "val_social_docs": 1,
+    "dev_social_docs": 24,
+    "dev_social_correct": 16,
+    "dev_social_accuracy": 0.6666666666666666,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 6.484733855714672,
+    "train_by_label": [
+      10,
+      8,
+      15,
+      1,
+      2,
+      6,
+      0
+    ],
+    "dev_social_predictions": [
+      6,
+      1,
+      16,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "못",
+    "train_social_docs": 14,
+    "train_other_docs": 114,
+    "val_social_docs": 0,
+    "dev_social_docs": 23,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.08695652173913043,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 6.214536611726561,
+    "train_by_label": [
+      12,
+      13,
+      14,
+      9,
+      24,
+      44,
+      12
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      2,
+      4,
+      8,
+      2,
+      5
+    ]
+  },
+  {
+    "token": "최저임금",
+    "train_social_docs": 9,
+    "train_other_docs": 16,
+    "val_social_docs": 2,
+    "dev_social_docs": 23,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.13043478260869565,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 6.214536611726561,
+    "train_by_label": [
+      0,
+      5,
+      9,
+      0,
+      1,
+      0,
+      10
+    ],
+    "dev_social_predictions": [
+      0,
+      7,
+      3,
+      1,
+      5,
+      1,
+      6
+    ]
+  },
+  {
+    "token": "3명",
+    "train_social_docs": 12,
+    "train_other_docs": 44,
+    "val_social_docs": 1,
+    "dev_social_docs": 22,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.36363636363636365,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      1,
+      1,
+      12,
+      1,
+      31,
+      5,
+      5
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      1,
+      10,
+      1,
+      2
+    ]
+  },
+  {
+    "token": "고용",
+    "train_social_docs": 0,
+    "train_other_docs": 9,
+    "val_social_docs": 0,
+    "dev_social_docs": 22,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 0.0,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      0,
+      3,
+      0,
+      1,
+      3,
+      1,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      5,
+      11,
+      1,
+      4,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "논란",
+    "train_social_docs": 46,
+    "train_other_docs": 140,
+    "val_social_docs": 3,
+    "dev_social_docs": 22,
+    "dev_social_correct": 12,
+    "dev_social_accuracy": 0.5454545454545454,
+    "train_social_per_1000": 9.956709956709958,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      12,
+      7,
+      46,
+      6,
+      56,
+      19,
+      40
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      12,
+      1,
+      8,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "대책",
+    "train_social_docs": 20,
+    "train_other_docs": 37,
+    "val_social_docs": 1,
+    "dev_social_docs": 22,
+    "dev_social_correct": 21,
+    "dev_social_accuracy": 0.9545454545454546,
+    "train_social_per_1000": 4.329004329004329,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      2,
+      7,
+      20,
+      2,
+      8,
+      1,
+      17
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      21,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "마스크",
+    "train_social_docs": 1,
+    "train_other_docs": 13,
+    "val_social_docs": 0,
+    "dev_social_docs": 22,
+    "dev_social_correct": 12,
+    "dev_social_accuracy": 0.5454545454545454,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      7,
+      5,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      12,
+      4,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "영상",
+    "train_social_docs": 26,
+    "train_other_docs": 134,
+    "val_social_docs": 2,
+    "dev_social_docs": 22,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.36363636363636365,
+    "train_social_per_1000": 5.627705627705628,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      27,
+      10,
+      26,
+      17,
+      20,
+      33,
+      27
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      7,
+      3,
+      1,
+      3
+    ]
+  },
+  {
+    "token": "위한",
+    "train_social_docs": 36,
+    "train_other_docs": 137,
+    "val_social_docs": 3,
+    "dev_social_docs": 22,
+    "dev_social_correct": 17,
+    "dev_social_accuracy": 0.7727272727272727,
+    "train_social_per_1000": 7.792207792207792,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      19,
+      18,
+      36,
+      30,
+      31,
+      8,
+      31
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      17,
+      3,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "청년",
+    "train_social_docs": 11,
+    "train_other_docs": 23,
+    "val_social_docs": 5,
+    "dev_social_docs": 22,
+    "dev_social_correct": 17,
+    "dev_social_accuracy": 0.7727272727272727,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 5.944339367738449,
+    "train_by_label": [
+      1,
+      3,
+      11,
+      2,
+      6,
+      1,
+      10
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      17,
+      1,
+      0,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "교육부",
+    "train_social_docs": 2,
+    "train_other_docs": 2,
+    "val_social_docs": 0,
+    "dev_social_docs": 21,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.42857142857142855,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 5.674142123750338,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      9,
+      4,
+      3,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "대표이사",
+    "train_social_docs": 15,
+    "train_other_docs": 4,
+    "val_social_docs": 3,
+    "dev_social_docs": 21,
+    "dev_social_correct": 18,
+    "dev_social_accuracy": 0.8571428571428571,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 5.674142123750338,
+    "train_by_label": [
+      0,
+      3,
+      15,
+      0,
+      0,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      18,
+      0,
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "설치",
+    "train_social_docs": 14,
+    "train_other_docs": 34,
+    "val_social_docs": 1,
+    "dev_social_docs": 21,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.3333333333333333,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 5.674142123750338,
+    "train_by_label": [
+      9,
+      3,
+      14,
+      1,
+      7,
+      3,
+      11
+    ],
+    "dev_social_predictions": [
+      3,
+      1,
+      7,
+      7,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "지급",
+    "train_social_docs": 4,
+    "train_other_docs": 12,
+    "val_social_docs": 0,
+    "dev_social_docs": 21,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.5238095238095238,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 5.674142123750338,
+    "train_by_label": [
+      0,
+      5,
+      4,
+      1,
+      3,
+      1,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      6,
+      11,
+      2,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "피해",
+    "train_social_docs": 37,
+    "train_other_docs": 84,
+    "val_social_docs": 0,
+    "dev_social_docs": 21,
+    "dev_social_correct": 17,
+    "dev_social_accuracy": 0.8095238095238095,
+    "train_social_per_1000": 8.008658008658008,
+    "dev_social_per_1000": 5.674142123750338,
+    "train_by_label": [
+      14,
+      5,
+      37,
+      18,
+      37,
+      2,
+      8
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      17,
+      3,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "내달",
+    "train_social_docs": 18,
+    "train_other_docs": 160,
+    "val_social_docs": 2,
+    "dev_social_docs": 20,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 3.896103896103896,
+    "dev_social_per_1000": 5.403944879762227,
+    "train_by_label": [
+      33,
+      26,
+      18,
+      45,
+      25,
+      16,
+      15
+    ],
+    "dev_social_predictions": [
+      0,
+      4,
+      5,
+      11,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "내일",
+    "train_social_docs": 20,
+    "train_other_docs": 152,
+    "val_social_docs": 2,
+    "dev_social_docs": 20,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.3,
+    "train_social_per_1000": 4.329004329004329,
+    "dev_social_per_1000": 5.403944879762227,
+    "train_by_label": [
+      26,
+      9,
+      20,
+      38,
+      7,
+      3,
+      69
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      4,
+      1,
+      0,
+      9
+    ]
+  },
+  {
+    "token": "대전",
+    "train_social_docs": 6,
+    "train_other_docs": 26,
+    "val_social_docs": 0,
+    "dev_social_docs": 20,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 1.2987012987012987,
+    "dev_social_per_1000": 5.403944879762227,
+    "train_by_label": [
+      8,
+      3,
+      6,
+      4,
+      0,
+      10,
+      1
+    ],
+    "dev_social_predictions": [
+      9,
+      0,
+      5,
+      3,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "연기",
+    "train_social_docs": 10,
+    "train_other_docs": 50,
+    "val_social_docs": 0,
+    "dev_social_docs": 20,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 5.403944879762227,
+    "train_by_label": [
+      4,
+      4,
+      10,
+      2,
+      22,
+      9,
+      9
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      4,
+      3,
+      5,
+      0,
+      7
+    ]
+  },
+  {
+    "token": "위기",
+    "train_social_docs": 7,
+    "train_other_docs": 75,
+    "val_social_docs": 1,
+    "dev_social_docs": 20,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.45,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 5.403944879762227,
+    "train_by_label": [
+      6,
+      8,
+      7,
+      3,
+      27,
+      15,
+      16
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      9,
+      6,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "하는",
+    "train_social_docs": 21,
+    "train_other_docs": 38,
+    "val_social_docs": 1,
+    "dev_social_docs": 20,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.3,
+    "train_social_per_1000": 4.545454545454546,
+    "dev_social_per_1000": 5.403944879762227,
+    "train_by_label": [
+      2,
+      2,
+      21,
+      11,
+      5,
+      3,
+      15
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      5,
+      2,
+      0,
+      7
+    ]
+  },
+  {
+    "token": "MBC",
+    "train_social_docs": 65,
+    "train_other_docs": 8,
+    "val_social_docs": 4,
+    "dev_social_docs": 19,
+    "dev_social_correct": 16,
+    "dev_social_accuracy": 0.8421052631578947,
+    "train_social_per_1000": 14.069264069264069,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      0,
+      0,
+      65,
+      3,
+      0,
+      2,
+      3
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      16,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "강원",
+    "train_social_docs": 7,
+    "train_other_docs": 58,
+    "val_social_docs": 0,
+    "dev_social_docs": 19,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.15789473684210525,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      0,
+      0,
+      7,
+      45,
+      1,
+      9,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      13,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "검사",
+    "train_social_docs": 4,
+    "train_other_docs": 11,
+    "val_social_docs": 1,
+    "dev_social_docs": 19,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.5263157894736842,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      2,
+      3,
+      4,
+      0,
+      2,
+      3,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      3,
+      1,
+      1,
+      4
+    ]
+  },
+  {
+    "token": "검찰",
+    "train_social_docs": 51,
+    "train_other_docs": 33,
+    "val_social_docs": 3,
+    "dev_social_docs": 19,
+    "dev_social_correct": 14,
+    "dev_social_accuracy": 0.7368421052631579,
+    "train_social_per_1000": 11.03896103896104,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      0,
+      3,
+      51,
+      0,
+      13,
+      2,
+      15
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      5
+    ]
+  },
+  {
+    "token": "고3",
+    "train_social_docs": 0,
+    "train_other_docs": 1,
+    "val_social_docs": 0,
+    "dev_social_docs": 19,
+    "dev_social_correct": 13,
+    "dev_social_accuracy": 0.6842105263157895,
+    "train_social_per_1000": 0.0,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      13,
+      4,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "내",
+    "train_social_docs": 14,
+    "train_other_docs": 138,
+    "val_social_docs": 0,
+    "dev_social_docs": 19,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.3684210526315789,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      15,
+      9,
+      14,
+      16,
+      52,
+      35,
+      11
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      7,
+      4,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "방역",
+    "train_social_docs": 2,
+    "train_other_docs": 0,
+    "val_social_docs": 0,
+    "dev_social_docs": 19,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.3684210526315789,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      3,
+      1,
+      7,
+      5,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "방통위",
+    "train_social_docs": 68,
+    "train_other_docs": 7,
+    "val_social_docs": 3,
+    "dev_social_docs": 19,
+    "dev_social_correct": 18,
+    "dev_social_accuracy": 0.9473684210526315,
+    "train_social_per_1000": 14.718614718614718,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      3,
+      0,
+      68,
+      3,
+      0,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "사업",
+    "train_social_docs": 23,
+    "train_other_docs": 63,
+    "val_social_docs": 2,
+    "dev_social_docs": 19,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.5789473684210527,
+    "train_social_per_1000": 4.978354978354979,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      21,
+      30,
+      23,
+      0,
+      8,
+      0,
+      4
+    ],
+    "dev_social_predictions": [
+      4,
+      3,
+      11,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "서울대",
+    "train_social_docs": 10,
+    "train_other_docs": 7,
+    "val_social_docs": 1,
+    "dev_social_docs": 19,
+    "dev_social_correct": 12,
+    "dev_social_accuracy": 0.631578947368421,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      6,
+      0,
+      10,
+      1,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      12,
+      5,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "안",
+    "train_social_docs": 10,
+    "train_other_docs": 198,
+    "val_social_docs": 1,
+    "dev_social_docs": 19,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.42105263157894735,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      27,
+      11,
+      10,
+      9,
+      73,
+      42,
+      36
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      1,
+      4,
+      0,
+      6
+    ]
+  },
+  {
+    "token": "확산",
+    "train_social_docs": 11,
+    "train_other_docs": 28,
+    "val_social_docs": 1,
+    "dev_social_docs": 19,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.3157894736842105,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 5.133747635774115,
+    "train_by_label": [
+      6,
+      5,
+      11,
+      1,
+      14,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      2,
+      2,
+      6,
+      3,
+      6,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "감염",
+    "train_social_docs": 2,
+    "train_other_docs": 9,
+    "val_social_docs": 1,
+    "dev_social_docs": 18,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.5555555555555556,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 4.863550391786004,
+    "train_by_label": [
+      5,
+      0,
+      2,
+      0,
+      4,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      4,
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "강화",
+    "train_social_docs": 18,
+    "train_other_docs": 133,
+    "val_social_docs": 3,
+    "dev_social_docs": 18,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.6111111111111112,
+    "train_social_per_1000": 3.896103896103896,
+    "dev_social_per_1000": 4.863550391786004,
+    "train_by_label": [
+      36,
+      25,
+      18,
+      2,
+      32,
+      3,
+      35
+    ],
+    "dev_social_predictions": [
+      2,
+      2,
+      11,
+      0,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "token": "대상",
+    "train_social_docs": 36,
+    "train_other_docs": 80,
+    "val_social_docs": 3,
+    "dev_social_docs": 18,
+    "dev_social_correct": 13,
+    "dev_social_accuracy": 0.7222222222222222,
+    "train_social_per_1000": 7.792207792207792,
+    "dev_social_per_1000": 4.863550391786004,
+    "train_by_label": [
+      22,
+      25,
+      36,
+      8,
+      10,
+      4,
+      11
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      13,
+      3,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "신규",
+    "train_social_docs": 12,
+    "train_other_docs": 39,
+    "val_social_docs": 1,
+    "dev_social_docs": 18,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.3888888888888889,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 4.863550391786004,
+    "train_by_label": [
+      15,
+      19,
+      12,
+      1,
+      3,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      7,
+      2,
+      3,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "우려",
+    "train_social_docs": 22,
+    "train_other_docs": 118,
+    "val_social_docs": 2,
+    "dev_social_docs": 18,
+    "dev_social_correct": 13,
+    "dev_social_accuracy": 0.7222222222222222,
+    "train_social_per_1000": 4.761904761904762,
+    "dev_social_per_1000": 4.863550391786004,
+    "train_by_label": [
+      6,
+      29,
+      22,
+      8,
+      52,
+      1,
+      22
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      13,
+      1,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "총장",
+    "train_social_docs": 7,
+    "train_other_docs": 1,
+    "val_social_docs": 2,
+    "dev_social_docs": 18,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.5555555555555556,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 4.863550391786004,
+    "train_by_label": [
+      0,
+      0,
+      7,
+      0,
+      1,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      1,
+      6,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "폐쇄",
+    "train_social_docs": 4,
+    "train_other_docs": 25,
+    "val_social_docs": 0,
+    "dev_social_docs": 18,
+    "dev_social_correct": 13,
+    "dev_social_accuracy": 0.7222222222222222,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 4.863550391786004,
+    "train_by_label": [
+      0,
+      4,
+      4,
+      0,
+      13,
+      0,
+      8
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      13,
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "고발",
+    "train_social_docs": 9,
+    "train_other_docs": 9,
+    "val_social_docs": 3,
+    "dev_social_docs": 17,
+    "dev_social_correct": 14,
+    "dev_social_accuracy": 0.8235294117647058,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      0,
+      0,
+      9,
+      0,
+      2,
+      1,
+      6
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      14,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "공모",
+    "train_social_docs": 20,
+    "train_other_docs": 57,
+    "val_social_docs": 1,
+    "dev_social_docs": 17,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.35294117647058826,
+    "train_social_per_1000": 4.329004329004329,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      10,
+      19,
+      20,
+      19,
+      0,
+      4,
+      5
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      10,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "근로자",
+    "train_social_docs": 4,
+    "train_other_docs": 6,
+    "val_social_docs": 1,
+    "dev_social_docs": 17,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.5882352941176471,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      0,
+      0,
+      4,
+      0,
+      3,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      3,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "token": "대구",
+    "train_social_docs": 4,
+    "train_other_docs": 30,
+    "val_social_docs": 1,
+    "dev_social_docs": 17,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.4117647058823529,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      0,
+      4,
+      4,
+      12,
+      0,
+      5,
+      9
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      8,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "token": "수상",
+    "train_social_docs": 16,
+    "train_other_docs": 59,
+    "val_social_docs": 0,
+    "dev_social_docs": 17,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 0.6470588235294118,
+    "train_social_per_1000": 3.463203463203463,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      24,
+      5,
+      16,
+      18,
+      4,
+      8,
+      0
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      11,
+      4,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "없는",
+    "train_social_docs": 11,
+    "train_other_docs": 86,
+    "val_social_docs": 0,
+    "dev_social_docs": 17,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.35294117647058826,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      13,
+      6,
+      11,
+      17,
+      17,
+      22,
+      11
+    ],
+    "dev_social_predictions": [
+      4,
+      0,
+      6,
+      6,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "예방",
+    "train_social_docs": 4,
+    "train_other_docs": 10,
+    "val_social_docs": 0,
+    "dev_social_docs": 17,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.23529411764705882,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      2,
+      3,
+      4,
+      0,
+      3,
+      1,
+      1
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      4,
+      8,
+      4,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "이사장",
+    "train_social_docs": 9,
+    "train_other_docs": 5,
+    "val_social_docs": 1,
+    "dev_social_docs": 17,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.5882352941176471,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      1,
+      1,
+      9,
+      0,
+      1,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      10,
+      3,
+      0,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "충북",
+    "train_social_docs": 1,
+    "train_other_docs": 74,
+    "val_social_docs": 0,
+    "dev_social_docs": 17,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.11764705882352941,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      72,
+      0,
+      1,
+      1
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      2,
+      12,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "후",
+    "train_social_docs": 25,
+    "train_other_docs": 208,
+    "val_social_docs": 1,
+    "dev_social_docs": 17,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.23529411764705882,
+    "train_social_per_1000": 5.411255411255412,
+    "dev_social_per_1000": 4.593353147797893,
+    "train_by_label": [
+      9,
+      35,
+      25,
+      3,
+      48,
+      79,
+      34
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      4,
+      1,
+      3,
+      4,
+      2
+    ]
+  },
+  {
+    "token": "1인당",
+    "train_social_docs": 3,
+    "train_other_docs": 8,
+    "val_social_docs": 0,
+    "dev_social_docs": 16,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.375,
+    "train_social_per_1000": 0.6493506493506493,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      2,
+      3,
+      3,
+      0,
+      0,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      7,
+      6,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "2명",
+    "train_social_docs": 15,
+    "train_other_docs": 62,
+    "val_social_docs": 1,
+    "dev_social_docs": 16,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.5625,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      2,
+      2,
+      15,
+      0,
+      52,
+      3,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      9,
+      0,
+      7,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "대응",
+    "train_social_docs": 16,
+    "train_other_docs": 85,
+    "val_social_docs": 2,
+    "dev_social_docs": 16,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.5625,
+    "train_social_per_1000": 3.463203463203463,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      6,
+      8,
+      16,
+      1,
+      38,
+      0,
+      32
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      9,
+      0,
+      1,
+      0,
+      6
+    ]
+  },
+  {
+    "token": "속",
+    "train_social_docs": 16,
+    "train_other_docs": 195,
+    "val_social_docs": 0,
+    "dev_social_docs": 16,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.125,
+    "train_social_per_1000": 3.463203463203463,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      14,
+      20,
+      16,
+      46,
+      75,
+      7,
+      33
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      2,
+      9,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "수험생",
+    "train_social_docs": 1,
+    "train_other_docs": 3,
+    "val_social_docs": 0,
+    "dev_social_docs": 16,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.1875,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      3,
+      10,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "앞두고",
+    "train_social_docs": 11,
+    "train_other_docs": 139,
+    "val_social_docs": 4,
+    "dev_social_docs": 16,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.1875,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      13,
+      22,
+      11,
+      10,
+      41,
+      17,
+      36
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      7,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "없어",
+    "train_social_docs": 15,
+    "train_other_docs": 112,
+    "val_social_docs": 2,
+    "dev_social_docs": 16,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      6,
+      11,
+      15,
+      4,
+      44,
+      11,
+      36
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      8,
+      0,
+      4,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "여성",
+    "train_social_docs": 11,
+    "train_other_docs": 87,
+    "val_social_docs": 3,
+    "dev_social_docs": 16,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.5625,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      1,
+      4,
+      11,
+      11,
+      63,
+      2,
+      6
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      9,
+      0,
+      5,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "이재갑",
+    "train_social_docs": 3,
+    "train_other_docs": 4,
+    "val_social_docs": 0,
+    "dev_social_docs": 16,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.125,
+    "train_social_per_1000": 0.6493506493506493,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      7
+    ]
+  },
+  {
+    "token": "전달",
+    "train_social_docs": 13,
+    "train_other_docs": 32,
+    "val_social_docs": 0,
+    "dev_social_docs": 16,
+    "dev_social_correct": 14,
+    "dev_social_accuracy": 0.875,
+    "train_social_per_1000": 2.813852813852814,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      3,
+      4,
+      13,
+      0,
+      7,
+      7,
+      11
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      14,
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "증가",
+    "train_social_docs": 10,
+    "train_other_docs": 169,
+    "val_social_docs": 1,
+    "dev_social_docs": 16,
+    "dev_social_correct": 1,
+    "dev_social_accuracy": 0.0625,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      7,
+      134,
+      10,
+      8,
+      11,
+      7,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      12,
+      1,
+      0,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "취소",
+    "train_social_docs": 5,
+    "train_other_docs": 32,
+    "val_social_docs": 4,
+    "dev_social_docs": 16,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.3125,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      2,
+      1,
+      5,
+      5,
+      8,
+      12,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      5,
+      5,
+      5,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "학생들",
+    "train_social_docs": 5,
+    "train_other_docs": 6,
+    "val_social_docs": 0,
+    "dev_social_docs": 16,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.3125,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 4.3231559038097815,
+    "train_by_label": [
+      1,
+      0,
+      5,
+      2,
+      1,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      5,
+      7,
+      1,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "2차",
+    "train_social_docs": 7,
+    "train_other_docs": 38,
+    "val_social_docs": 0,
+    "dev_social_docs": 15,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.4666666666666667,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      3,
+      8,
+      7,
+      1,
+      9,
+      8,
+      9
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      3,
+      2,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "SBS",
+    "train_social_docs": 15,
+    "train_other_docs": 5,
+    "val_social_docs": 2,
+    "dev_social_docs": 15,
+    "dev_social_correct": 14,
+    "dev_social_accuracy": 0.9333333333333333,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      1,
+      0,
+      15,
+      1,
+      0,
+      1,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      14,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "내년",
+    "train_social_docs": 15,
+    "train_other_docs": 187,
+    "val_social_docs": 0,
+    "dev_social_docs": 15,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      43,
+      56,
+      15,
+      22,
+      27,
+      19,
+      20
+    ],
+    "dev_social_predictions": [
+      2,
+      5,
+      3,
+      4,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "노사",
+    "train_social_docs": 4,
+    "train_other_docs": 0,
+    "val_social_docs": 0,
+    "dev_social_docs": 15,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      3,
+      3,
+      0,
+      1,
+      1,
+      6
+    ]
+  },
+  {
+    "token": "반대",
+    "train_social_docs": 14,
+    "train_other_docs": 72,
+    "val_social_docs": 3,
+    "dev_social_docs": 15,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.4,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      3,
+      2,
+      14,
+      0,
+      53,
+      0,
+      14
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      6,
+      0,
+      7,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "발표",
+    "train_social_docs": 19,
+    "train_other_docs": 105,
+    "val_social_docs": 1,
+    "dev_social_docs": 15,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.4,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      20,
+      16,
+      19,
+      5,
+      19,
+      13,
+      32
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      2,
+      0,
+      0,
+      7
+    ]
+  },
+  {
+    "token": "전원",
+    "train_social_docs": 2,
+    "train_other_docs": 14,
+    "val_social_docs": 0,
+    "dev_social_docs": 15,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.6666666666666666,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      1,
+      0,
+      2,
+      0,
+      7,
+      4,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      2,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "조사",
+    "train_social_docs": 29,
+    "train_other_docs": 62,
+    "val_social_docs": 4,
+    "dev_social_docs": 15,
+    "dev_social_correct": 12,
+    "dev_social_accuracy": 0.8,
+    "train_social_per_1000": 6.2770562770562774,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      3,
+      6,
+      29,
+      1,
+      34,
+      3,
+      15
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      12,
+      0,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "최대",
+    "train_social_docs": 17,
+    "train_other_docs": 232,
+    "val_social_docs": 1,
+    "dev_social_docs": 15,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.3333333333333333,
+    "train_social_per_1000": 3.6796536796536796,
+    "dev_social_per_1000": 4.05295865982167,
+    "train_by_label": [
+      37,
+      90,
+      17,
+      39,
+      52,
+      9,
+      5
+    ],
+    "dev_social_predictions": [
+      1,
+      5,
+      5,
+      3,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "1명",
+    "train_social_docs": 3,
+    "train_other_docs": 31,
+    "val_social_docs": 1,
+    "dev_social_docs": 14,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.5714285714285714,
+    "train_social_per_1000": 0.6493506493506493,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      1,
+      4,
+      3,
+      0,
+      24,
+      1,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      0,
+      6,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "간담회",
+    "train_social_docs": 25,
+    "train_other_docs": 36,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 12,
+    "dev_social_accuracy": 0.8571428571428571,
+    "train_social_per_1000": 5.411255411255412,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      4,
+      9,
+      25,
+      3,
+      2,
+      0,
+      18
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      12,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "검토",
+    "train_social_docs": 15,
+    "train_other_docs": 96,
+    "val_social_docs": 1,
+    "dev_social_docs": 14,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.6428571428571429,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      8,
+      21,
+      15,
+      0,
+      37,
+      4,
+      26
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      9,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "것",
+    "train_social_docs": 38,
+    "train_other_docs": 442,
+    "val_social_docs": 6,
+    "dev_social_docs": 14,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.14285714285714285,
+    "train_social_per_1000": 8.225108225108226,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      45,
+      37,
+      38,
+      17,
+      151,
+      85,
+      107
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      2,
+      2,
+      2,
+      0,
+      7
+    ]
+  },
+  {
+    "token": "고교",
+    "train_social_docs": 1,
+    "train_other_docs": 7,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.14285714285714285,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      5,
+      0
+    ],
+    "dev_social_predictions": [
+      2,
+      1,
+      2,
+      3,
+      0,
+      6,
+      0
+    ]
+  },
+  {
+    "token": "날",
+    "train_social_docs": 19,
+    "train_other_docs": 61,
+    "val_social_docs": 1,
+    "dev_social_docs": 14,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.21428571428571427,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      5,
+      5,
+      19,
+      19,
+      17,
+      4,
+      11
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      3,
+      9,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "대학생",
+    "train_social_docs": 12,
+    "train_other_docs": 14,
+    "val_social_docs": 1,
+    "dev_social_docs": 14,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.7142857142857143,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      4,
+      1,
+      12,
+      1,
+      6,
+      2,
+      0
+    ],
+    "dev_social_predictions": [
+      3,
+      0,
+      10,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "더",
+    "train_social_docs": 10,
+    "train_other_docs": 297,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.21428571428571427,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      49,
+      44,
+      10,
+      44,
+      55,
+      69,
+      36
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      3,
+      5,
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "돌봄",
+    "train_social_docs": 1,
+    "train_other_docs": 1,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      7,
+      4,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "법원",
+    "train_social_docs": 13,
+    "train_other_docs": 29,
+    "val_social_docs": 1,
+    "dev_social_docs": 14,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.7142857142857143,
+    "train_social_per_1000": 2.813852813852814,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      0,
+      1,
+      13,
+      0,
+      26,
+      2,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      0,
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "보도",
+    "train_social_docs": 14,
+    "train_other_docs": 43,
+    "val_social_docs": 3,
+    "dev_social_docs": 14,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.6428571428571429,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      0,
+      2,
+      14,
+      2,
+      13,
+      1,
+      25
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      9,
+      0,
+      3,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "부총리",
+    "train_social_docs": 2,
+    "train_other_docs": 41,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 1,
+    "dev_social_accuracy": 0.07142857142857142,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      18,
+      0,
+      23
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      12
+    ]
+  },
+  {
+    "token": "사장에",
+    "train_social_docs": 8,
+    "train_other_docs": 3,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 12,
+    "dev_social_accuracy": 0.8571428571428571,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      0,
+      3,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      12,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "연속",
+    "train_social_docs": 10,
+    "train_other_docs": 271,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.6428571428571429,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      5,
+      44,
+      10,
+      13,
+      15,
+      189,
+      5
+    ],
+    "dev_social_predictions": [
+      1,
+      3,
+      9,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "위해",
+    "train_social_docs": 14,
+    "train_other_docs": 146,
+    "val_social_docs": 1,
+    "dev_social_docs": 14,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.21428571428571427,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      10,
+      12,
+      14,
+      7,
+      34,
+      31,
+      52
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      1,
+      3
+    ]
+  },
+  {
+    "token": "점검",
+    "train_social_docs": 15,
+    "train_other_docs": 37,
+    "val_social_docs": 1,
+    "dev_social_docs": 14,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.7142857142857143,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      1,
+      7,
+      15,
+      1,
+      0,
+      10,
+      18
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      3,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "청소년",
+    "train_social_docs": 11,
+    "train_other_docs": 20,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.5714285714285714,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      3,
+      1,
+      11,
+      11,
+      3,
+      2,
+      0
+    ],
+    "dev_social_predictions": [
+      2,
+      1,
+      8,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "한",
+    "train_social_docs": 25,
+    "train_other_docs": 180,
+    "val_social_docs": 2,
+    "dev_social_docs": 14,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.35714285714285715,
+    "train_social_per_1000": 5.411255411255412,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      24,
+      9,
+      25,
+      37,
+      21,
+      67,
+      22
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      5,
+      5,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "token": "협력",
+    "train_social_docs": 15,
+    "train_other_docs": 97,
+    "val_social_docs": 2,
+    "dev_social_docs": 14,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.7142857142857143,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      41,
+      16,
+      15,
+      0,
+      26,
+      0,
+      14
+    ],
+    "dev_social_predictions": [
+      4,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "회장에",
+    "train_social_docs": 4,
+    "train_other_docs": 5,
+    "val_social_docs": 0,
+    "dev_social_docs": 14,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.7142857142857143,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 3.7827614158335585,
+    "train_by_label": [
+      1,
+      2,
+      4,
+      1,
+      0,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      3,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "긴급",
+    "train_social_docs": 2,
+    "train_other_docs": 25,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6153846153846154,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      3,
+      0,
+      2,
+      0,
+      10,
+      1,
+      11
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      1,
+      1,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "비대면",
+    "train_social_docs": 0,
+    "train_other_docs": 3,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6153846153846154,
+    "train_social_per_1000": 0.0,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      8,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "설립",
+    "train_social_docs": 10,
+    "train_other_docs": 28,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.6923076923076923,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      7,
+      9,
+      10,
+      1,
+      8,
+      1,
+      2
+    ],
+    "dev_social_predictions": [
+      2,
+      1,
+      9,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "요구",
+    "train_social_docs": 17,
+    "train_other_docs": 77,
+    "val_social_docs": 3,
+    "dev_social_docs": 13,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.5384615384615384,
+    "train_social_per_1000": 3.6796536796536796,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      1,
+      14,
+      17,
+      0,
+      38,
+      6,
+      18
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      7,
+      0,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "유치원",
+    "train_social_docs": 3,
+    "train_other_docs": 2,
+    "val_social_docs": 1,
+    "dev_social_docs": 13,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.38461538461538464,
+    "train_social_per_1000": 0.6493506493506493,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      5,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "유학생",
+    "train_social_docs": 2,
+    "train_other_docs": 5,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.38461538461538464,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      4,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      5,
+      5,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "장학금",
+    "train_social_docs": 5,
+    "train_other_docs": 4,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.6923076923076923,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      0,
+      5,
+      0,
+      1,
+      2,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      9,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "제공",
+    "train_social_docs": 13,
+    "train_other_docs": 73,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6153846153846154,
+    "train_social_per_1000": 2.813852813852814,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      40,
+      19,
+      13,
+      9,
+      3,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      8,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "제주",
+    "train_social_docs": 15,
+    "train_other_docs": 78,
+    "val_social_docs": 3,
+    "dev_social_docs": 13,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.23076923076923078,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      3,
+      15,
+      60,
+      0,
+      10,
+      5
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      10,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "집회",
+    "train_social_docs": 4,
+    "train_other_docs": 26,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6153846153846154,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      0,
+      4,
+      0,
+      21,
+      2,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      8,
+      1,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "총파업",
+    "train_social_docs": 5,
+    "train_other_docs": 4,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.38461538461538464,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      0,
+      5,
+      0,
+      4,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      5,
+      2,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "출범",
+    "train_social_docs": 21,
+    "train_other_docs": 38,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.7692307692307693,
+    "train_social_per_1000": 4.545454545454546,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      13,
+      5,
+      21,
+      2,
+      5,
+      4,
+      9
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "취임",
+    "train_social_docs": 14,
+    "train_other_docs": 21,
+    "val_social_docs": 1,
+    "dev_social_docs": 13,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.6923076923076923,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      2,
+      0,
+      14,
+      0,
+      6,
+      1,
+      12
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      9,
+      0,
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "token": "필요",
+    "train_social_docs": 25,
+    "train_other_docs": 76,
+    "val_social_docs": 3,
+    "dev_social_docs": 13,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6153846153846154,
+    "train_social_per_1000": 5.411255411255412,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      9,
+      11,
+      25,
+      1,
+      20,
+      8,
+      27
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      4,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "한국노총",
+    "train_social_docs": 2,
+    "train_other_docs": 0,
+    "val_social_docs": 0,
+    "dev_social_docs": 13,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.15384615384615385,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      2,
+      0,
+      3,
+      1,
+      7
+    ]
+  },
+  {
+    "token": "현장",
+    "train_social_docs": 19,
+    "train_other_docs": 30,
+    "val_social_docs": 3,
+    "dev_social_docs": 13,
+    "dev_social_correct": 13,
+    "dev_social_accuracy": 1.0,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      5,
+      3,
+      19,
+      2,
+      4,
+      7,
+      9
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      13,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "화재",
+    "train_social_docs": 19,
+    "train_other_docs": 10,
+    "val_social_docs": 4,
+    "dev_social_docs": 13,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.23076923076923078,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 3.512564171845447,
+    "train_by_label": [
+      0,
+      0,
+      19,
+      2,
+      7,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      3,
+      5,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "token": "2주",
+    "train_social_docs": 0,
+    "train_other_docs": 17,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 1,
+    "dev_social_accuracy": 0.08333333333333333,
+    "train_social_per_1000": 0.0,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      0,
+      4,
+      0,
+      3,
+      2,
+      6,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      1,
+      8,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "개선",
+    "train_social_docs": 12,
+    "train_other_docs": 46,
+    "val_social_docs": 4,
+    "dev_social_docs": 12,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      3,
+      23,
+      12,
+      0,
+      10,
+      2,
+      8
+    ],
+    "dev_social_predictions": [
+      1,
+      3,
+      6,
+      0,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "경기도",
+    "train_social_docs": 12,
+    "train_other_docs": 38,
+    "val_social_docs": 2,
+    "dev_social_docs": 12,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6666666666666666,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      1,
+      1,
+      12,
+      33,
+      0,
+      3,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      4,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "공개",
+    "train_social_docs": 26,
+    "train_other_docs": 238,
+    "val_social_docs": 4,
+    "dev_social_docs": 12,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.16666666666666666,
+    "train_social_per_1000": 5.627705627705628,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      136,
+      14,
+      26,
+      11,
+      39,
+      7,
+      31
+    ],
+    "dev_social_predictions": [
+      6,
+      0,
+      2,
+      1,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "뉴스",
+    "train_social_docs": 35,
+    "train_other_docs": 29,
+    "val_social_docs": 2,
+    "dev_social_docs": 12,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6666666666666666,
+    "train_social_per_1000": 7.575757575757576,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      18,
+      3,
+      35,
+      1,
+      2,
+      0,
+      5
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      8,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "달",
+    "train_social_docs": 5,
+    "train_other_docs": 63,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      19,
+      9,
+      5,
+      10,
+      17,
+      6,
+      2
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      3,
+      4,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "도입",
+    "train_social_docs": 18,
+    "train_other_docs": 99,
+    "val_social_docs": 4,
+    "dev_social_docs": 12,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.4166666666666667,
+    "train_social_per_1000": 3.896103896103896,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      36,
+      20,
+      18,
+      6,
+      18,
+      7,
+      12
+    ],
+    "dev_social_predictions": [
+      7,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "마련",
+    "train_social_docs": 8,
+    "train_other_docs": 35,
+    "val_social_docs": 2,
+    "dev_social_docs": 12,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      13,
+      5,
+      8,
+      2,
+      5,
+      1,
+      9
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      3,
+      4,
+      0,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "문제",
+    "train_social_docs": 16,
+    "train_other_docs": 84,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 3.463203463203463,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      6,
+      7,
+      16,
+      3,
+      32,
+      7,
+      29
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      0,
+      3,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "반발",
+    "train_social_docs": 8,
+    "train_other_docs": 50,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.6666666666666666,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      0,
+      3,
+      8,
+      0,
+      36,
+      0,
+      11
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      0,
+      4,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "변경",
+    "train_social_docs": 7,
+    "train_other_docs": 34,
+    "val_social_docs": 0,
+    "dev_social_docs": 12,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      5,
+      18,
+      7,
+      0,
+      4,
+      4,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      6,
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "사망",
+    "train_social_docs": 14,
+    "train_other_docs": 205,
+    "val_social_docs": 3,
+    "dev_social_docs": 12,
+    "dev_social_correct": 1,
+    "dev_social_accuracy": 0.08333333333333333,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      1,
+      0,
+      14,
+      0,
+      198,
+      0,
+      6
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      1,
+      0,
+      11,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "새",
+    "train_social_docs": 21,
+    "train_other_docs": 263,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.3333333333333333,
+    "train_social_per_1000": 4.545454545454546,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      55,
+      20,
+      21,
+      17,
+      74,
+      47,
+      50
+    ],
+    "dev_social_predictions": [
+      3,
+      0,
+      4,
+      5,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "선발",
+    "train_social_docs": 4,
+    "train_other_docs": 95,
+    "val_social_docs": 0,
+    "dev_social_docs": 12,
+    "dev_social_correct": 1,
+    "dev_social_accuracy": 0.08333333333333333,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      4,
+      0,
+      4,
+      0,
+      1,
+      90,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      11,
+      0
+    ]
+  },
+  {
+    "token": "수",
+    "train_social_docs": 18,
+    "train_other_docs": 151,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.3333333333333333,
+    "train_social_per_1000": 3.896103896103896,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      31,
+      12,
+      18,
+      20,
+      23,
+      31,
+      34
+    ],
+    "dev_social_predictions": [
+      2,
+      1,
+      4,
+      3,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "숨진",
+    "train_social_docs": 2,
+    "train_other_docs": 12,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.5833333333333334,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      9,
+      3,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      3,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "온라인으로",
+    "train_social_docs": 0,
+    "train_other_docs": 2,
+    "val_social_docs": 0,
+    "dev_social_docs": 12,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 0.0,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      8,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "일부",
+    "train_social_docs": 10,
+    "train_other_docs": 74,
+    "val_social_docs": 2,
+    "dev_social_docs": 12,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.3333333333333333,
+    "train_social_per_1000": 2.1645021645021645,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      9,
+      10,
+      10,
+      19,
+      27,
+      2,
+      7
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      4,
+      2,
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "장관",
+    "train_social_docs": 34,
+    "train_other_docs": 106,
+    "val_social_docs": 4,
+    "dev_social_docs": 12,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 7.359307359307359,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      6,
+      4,
+      34,
+      7,
+      16,
+      2,
+      71
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      3,
+      1,
+      0,
+      0,
+      6
+    ]
+  },
+  {
+    "token": "장애인",
+    "train_social_docs": 1,
+    "train_other_docs": 11,
+    "val_social_docs": 1,
+    "dev_social_docs": 12,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.8333333333333334,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      10,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "접수",
+    "train_social_docs": 12,
+    "train_other_docs": 19,
+    "val_social_docs": 3,
+    "dev_social_docs": 12,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.25,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      2,
+      10,
+      12,
+      2,
+      1,
+      0,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      3,
+      6,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "주요",
+    "train_social_docs": 8,
+    "train_other_docs": 63,
+    "val_social_docs": 3,
+    "dev_social_docs": 12,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.5833333333333334,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      5,
+      12,
+      8,
+      5,
+      13,
+      6,
+      22
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      7,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "지역",
+    "train_social_docs": 14,
+    "train_other_docs": 39,
+    "val_social_docs": 2,
+    "dev_social_docs": 12,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 3.0303030303030303,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      4,
+      2,
+      14,
+      19,
+      9,
+      0,
+      5
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      4,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "지원금",
+    "train_social_docs": 9,
+    "train_other_docs": 21,
+    "val_social_docs": 0,
+    "dev_social_docs": 12,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.16666666666666666,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 3.242366927857336,
+    "train_by_label": [
+      14,
+      5,
+      9,
+      0,
+      0,
+      1,
+      1
+    ],
+    "dev_social_predictions": [
+      4,
+      3,
+      2,
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "1위",
+    "train_social_docs": 9,
+    "train_other_docs": 220,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.18181818181818182,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      40,
+      41,
+      9,
+      29,
+      13,
+      92,
+      5
+    ],
+    "dev_social_predictions": [
+      2,
+      4,
+      2,
+      0,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "token": "2020",
+    "train_social_docs": 0,
+    "train_other_docs": 9,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.18181818181818182,
+    "train_social_per_1000": 0.0,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      1,
+      0,
+      4,
+      2,
+      2,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      2,
+      8,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "4명",
+    "train_social_docs": 7,
+    "train_other_docs": 32,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.6363636363636364,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      1,
+      2,
+      7,
+      1,
+      18,
+      9,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      1,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "50대",
+    "train_social_docs": 12,
+    "train_other_docs": 3,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.6363636363636364,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      1,
+      12,
+      0,
+      1,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      1,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "5명",
+    "train_social_docs": 2,
+    "train_other_docs": 41,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.6363636363636364,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      1,
+      29,
+      5,
+      6
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      1,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "감소",
+    "train_social_docs": 8,
+    "train_other_docs": 139,
+    "val_social_docs": 3,
+    "dev_social_docs": 11,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.36363636363636365,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      7,
+      110,
+      8,
+      1,
+      17,
+      1,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      5,
+      4,
+      0,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "거리두기",
+    "train_social_docs": 0,
+    "train_other_docs": 3,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.45454545454545453,
+    "train_social_per_1000": 0.0,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      5,
+      3,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "token": "경찰",
+    "train_social_docs": 33,
+    "train_other_docs": 53,
+    "val_social_docs": 4,
+    "dev_social_docs": 11,
+    "dev_social_correct": 11,
+    "dev_social_accuracy": 1.0,
+    "train_social_per_1000": 7.142857142857143,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      0,
+      33,
+      1,
+      44,
+      4,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "공공기관",
+    "train_social_docs": 12,
+    "train_other_docs": 9,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.6363636363636364,
+    "train_social_per_1000": 2.5974025974025974,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      4,
+      12,
+      1,
+      0,
+      0,
+      4
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      7,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "국내",
+    "train_social_docs": 25,
+    "train_other_docs": 260,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 0,
+    "dev_social_accuracy": 0.0,
+    "train_social_per_1000": 5.411255411255412,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      113,
+      98,
+      25,
+      29,
+      7,
+      8,
+      5
+    ],
+    "dev_social_predictions": [
+      2,
+      3,
+      0,
+      6,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "기업",
+    "train_social_docs": 19,
+    "train_other_docs": 85,
+    "val_social_docs": 2,
+    "dev_social_docs": 11,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.45454545454545453,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      18,
+      41,
+      19,
+      0,
+      19,
+      1,
+      6
+    ],
+    "dev_social_predictions": [
+      1,
+      4,
+      5,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "비상",
+    "train_social_docs": 4,
+    "train_other_docs": 25,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5454545454545454,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      3,
+      4,
+      4,
+      3,
+      8,
+      4,
+      3
+    ],
+    "dev_social_predictions": [
+      2,
+      0,
+      6,
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "시작",
+    "train_social_docs": 13,
+    "train_other_docs": 113,
+    "val_social_docs": 3,
+    "dev_social_docs": 11,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.2727272727272727,
+    "train_social_per_1000": 2.813852813852814,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      26,
+      7,
+      13,
+      14,
+      20,
+      28,
+      18
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      3,
+      5,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "압수수색",
+    "train_social_docs": 19,
+    "train_other_docs": 6,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 10,
+    "dev_social_accuracy": 0.9090909090909091,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      1,
+      19,
+      0,
+      2,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      10,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "외국인",
+    "train_social_docs": 19,
+    "train_other_docs": 128,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.6363636363636364,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      2,
+      40,
+      19,
+      7,
+      19,
+      56,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      7,
+      2,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "전북",
+    "train_social_docs": 11,
+    "train_other_docs": 85,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5454545454545454,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      2,
+      11,
+      29,
+      0,
+      47,
+      7
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      5,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "전환",
+    "train_social_docs": 9,
+    "train_other_docs": 45,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.36363636363636365,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      8,
+      28,
+      9,
+      0,
+      6,
+      1,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      5,
+      4,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "정부",
+    "train_social_docs": 18,
+    "train_other_docs": 272,
+    "val_social_docs": 4,
+    "dev_social_docs": 11,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.2727272727272727,
+    "train_social_per_1000": 3.896103896103896,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      11,
+      20,
+      18,
+      3,
+      84,
+      2,
+      152
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      0,
+      1,
+      0,
+      7
+    ]
+  },
+  {
+    "token": "중단",
+    "train_social_docs": 5,
+    "train_other_docs": 73,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.36363636363636365,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      4,
+      10,
+      5,
+      1,
+      32,
+      9,
+      17
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      4,
+      0,
+      2,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "진행",
+    "train_social_docs": 11,
+    "train_other_docs": 44,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.7272727272727273,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      11,
+      7,
+      11,
+      10,
+      6,
+      2,
+      8
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "차별",
+    "train_social_docs": 5,
+    "train_other_docs": 3,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5454545454545454,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      1,
+      5,
+      0,
+      2,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      4,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "참석자들",
+    "train_social_docs": 2,
+    "train_other_docs": 4,
+    "val_social_docs": 1,
+    "dev_social_docs": 11,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.36363636363636365,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      4,
+      1,
+      2,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "청주",
+    "train_social_docs": 4,
+    "train_other_docs": 6,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5454545454545454,
+    "train_social_per_1000": 0.8658008658008658,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      1,
+      4,
+      4,
+      0,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      6,
+      2,
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "촉구하는",
+    "train_social_docs": 1,
+    "train_other_docs": 0,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.36363636363636365,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      4,
+      3,
+      1,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "토론회",
+    "train_social_docs": 23,
+    "train_other_docs": 16,
+    "val_social_docs": 3,
+    "dev_social_docs": 11,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.6363636363636364,
+    "train_social_per_1000": 4.978354978354979,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      6,
+      0,
+      23,
+      1,
+      0,
+      0,
+      9
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      0,
+      1,
+      0,
+      3
+    ]
+  },
+  {
+    "token": "하루",
+    "train_social_docs": 8,
+    "train_other_docs": 61,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.2727272727272727,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      16,
+      8,
+      8,
+      9,
+      12,
+      6,
+      10
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      3,
+      2,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "한국",
+    "train_social_docs": 38,
+    "train_other_docs": 360,
+    "val_social_docs": 3,
+    "dev_social_docs": 11,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.5454545454545454,
+    "train_social_per_1000": 8.225108225108226,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      57,
+      48,
+      38,
+      59,
+      42,
+      127,
+      27
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      6,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "합의",
+    "train_social_docs": 8,
+    "train_other_docs": 126,
+    "val_social_docs": 0,
+    "dev_social_docs": 11,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.18181818181818182,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 2.9721696838692244,
+    "train_by_label": [
+      2,
+      5,
+      8,
+      1,
+      62,
+      5,
+      51
+    ],
+    "dev_social_predictions": [
+      1,
+      2,
+      2,
+      0,
+      0,
+      0,
+      6
+    ]
+  },
+  {
+    "token": "6월",
+    "train_social_docs": 7,
+    "train_other_docs": 36,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.4,
+    "train_social_per_1000": 1.5151515151515151,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      3,
+      7,
+      7,
+      8,
+      7,
+      6,
+      5
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      4,
+      2,
+      0,
+      0,
+      4
+    ]
+  },
+  {
+    "token": "PD",
+    "train_social_docs": 5,
+    "train_other_docs": 1,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.6,
+    "train_social_per_1000": 1.0822510822510822,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      5,
+      1,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      0,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "개강",
+    "train_social_docs": 1,
+    "train_other_docs": 1,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.4,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      4,
+      1,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "경쟁률",
+    "train_social_docs": 1,
+    "train_other_docs": 7,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      1,
+      4,
+      1,
+      0,
+      0,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      2,
+      2,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "token": "노동자들",
+    "train_social_docs": 1,
+    "train_other_docs": 1,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      2,
+      4,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "된",
+    "train_social_docs": 8,
+    "train_other_docs": 33,
+    "val_social_docs": 3,
+    "dev_social_docs": 10,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.3,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      4,
+      0,
+      8,
+      6,
+      6,
+      13,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      3,
+      4,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "token": "또",
+    "train_social_docs": 24,
+    "train_other_docs": 256,
+    "val_social_docs": 2,
+    "dev_social_docs": 10,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 5.194805194805195,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      11,
+      29,
+      24,
+      20,
+      116,
+      43,
+      37
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      2,
+      1,
+      4,
+      2,
+      1
+    ]
+  },
+  {
+    "token": "부산교육청",
+    "train_social_docs": 1,
+    "train_other_docs": 0,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      1,
+      5,
+      2,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "분야",
+    "train_social_docs": 6,
+    "train_other_docs": 26,
+    "val_social_docs": 1,
+    "dev_social_docs": 10,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.6,
+    "train_social_per_1000": 1.2987012987012987,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      13,
+      6,
+      6,
+      4,
+      1,
+      0,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      6,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "산재",
+    "train_social_docs": 1,
+    "train_other_docs": 1,
+    "val_social_docs": 2,
+    "dev_social_docs": 10,
+    "dev_social_correct": 6,
+    "dev_social_accuracy": 0.6,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      6,
+      2,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "수사",
+    "train_social_docs": 39,
+    "train_other_docs": 50,
+    "val_social_docs": 3,
+    "dev_social_docs": 10,
+    "dev_social_correct": 9,
+    "dev_social_accuracy": 0.9,
+    "train_social_per_1000": 8.441558441558442,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      1,
+      39,
+      0,
+      25,
+      1,
+      23
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "시행",
+    "train_social_docs": 8,
+    "train_other_docs": 21,
+    "val_social_docs": 1,
+    "dev_social_docs": 10,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.4,
+    "train_social_per_1000": 1.7316017316017316,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      5,
+      10,
+      8,
+      0,
+      3,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      4,
+      4,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "아파트",
+    "train_social_docs": 15,
+    "train_other_docs": 89,
+    "val_social_docs": 2,
+    "dev_social_docs": 10,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.3,
+    "train_social_per_1000": 3.2467532467532467,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      3,
+      76,
+      15,
+      0,
+      7,
+      1,
+      2
+    ],
+    "dev_social_predictions": [
+      0,
+      7,
+      3,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "앞둔",
+    "train_social_docs": 6,
+    "train_other_docs": 95,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 5,
+    "dev_social_accuracy": 0.5,
+    "train_social_per_1000": 1.2987012987012987,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      6,
+      4,
+      6,
+      10,
+      25,
+      37,
+      13
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      5,
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  {
+    "token": "울산",
+    "train_social_docs": 13,
+    "train_other_docs": 32,
+    "val_social_docs": 2,
+    "dev_social_docs": 10,
+    "dev_social_correct": 3,
+    "dev_social_accuracy": 0.3,
+    "train_social_per_1000": 2.813852813852814,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      4,
+      13,
+      12,
+      0,
+      11,
+      5
+    ],
+    "dev_social_predictions": [
+      0,
+      3,
+      3,
+      3,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "정책",
+    "train_social_docs": 11,
+    "train_other_docs": 44,
+    "val_social_docs": 1,
+    "dev_social_docs": 10,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.7,
+    "train_social_per_1000": 2.380952380952381,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      6,
+      8,
+      11,
+      2,
+      13,
+      0,
+      15
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "체결",
+    "train_social_docs": 21,
+    "train_other_docs": 48,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.8,
+    "train_social_per_1000": 4.545454545454546,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      8,
+      28,
+      21,
+      0,
+      9,
+      2,
+      1
+    ],
+    "dev_social_predictions": [
+      0,
+      1,
+      8,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "추석",
+    "train_social_docs": 9,
+    "train_other_docs": 30,
+    "val_social_docs": 3,
+    "dev_social_docs": 10,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 1.948051948051948,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      3,
+      5,
+      9,
+      17,
+      1,
+      0,
+      4
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      2,
+      7,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "충북소식",
+    "train_social_docs": 2,
+    "train_other_docs": 0,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 4,
+    "dev_social_accuracy": 0.4,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      1,
+      0,
+      4,
+      4,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "token": "취업",
+    "train_social_docs": 2,
+    "train_other_docs": 5,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 7,
+    "dev_social_accuracy": 0.7,
+    "train_social_per_1000": 0.4329004329004329,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      3
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      7,
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "token": "혐의",
+    "train_social_docs": 19,
+    "train_other_docs": 47,
+    "val_social_docs": 3,
+    "dev_social_docs": 10,
+    "dev_social_correct": 8,
+    "dev_social_accuracy": 0.8,
+    "train_social_per_1000": 4.112554112554113,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      1,
+      19,
+      0,
+      30,
+      5,
+      11
+    ],
+    "dev_social_predictions": [
+      0,
+      0,
+      8,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "token": "확산에",
+    "train_social_docs": 1,
+    "train_other_docs": 2,
+    "val_social_docs": 0,
+    "dev_social_docs": 10,
+    "dev_social_correct": 2,
+    "dev_social_accuracy": 0.2,
+    "train_social_per_1000": 0.21645021645021645,
+    "dev_social_per_1000": 2.7019724398811134,
+    "train_by_label": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    "dev_social_predictions": [
+      0,
+      2,
+      2,
+      5,
+      0,
+      1,
+      0
+    ]
+  }
+]

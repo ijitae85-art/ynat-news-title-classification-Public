@@ -1,0 +1,88 @@
+{
+  "recorded_at_kst": "2026-11-09T02:21:24.689497+09:00",
+  "steps": [
+    {
+      "command": "Official pinned KLUE source download with size/Git blob/SHA256 checks",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python -B -u -m ynat_modeling.train_text_experiment --run-dir output/ynat_social_improvement_20261109 --stage prepare",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python -B -m unittest ynat_modeling.test_text_features ynat_modeling.tests -v",
+      "exit_code": 0,
+      "tests": 28
+    },
+    {
+      "command": ".venv/bin/python -B run_ynat_text.py",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python -B -u .cloud-backup/.run/report_text_improvement.py",
+      "exit_code": 0
+    }
+  ],
+  "training": {
+    "command": [
+      "/workspace/codex-backup-machine-learning/.venv/bin/python",
+      "-B",
+      "-u",
+      "-m",
+      "ynat_modeling.train_text_experiment",
+      "--run-dir",
+      "/workspace/codex-backup-machine-learning/output/ynat_social_improvement_20261109",
+      "--stage",
+      "train"
+    ],
+    "started_at_kst": "2026-11-09T02:09:31.169655+09:00",
+    "seconds": 52.920255602002726,
+    "exit_code": 0
+  },
+  "followup": {
+    "command": [
+      "/workspace/codex-backup-machine-learning/.venv/bin/python",
+      "-B",
+      "-u",
+      "/workspace/codex-backup-machine-learning/output/ynat_social_improvement_20261109/augmentation_followup.py"
+    ],
+    "started_at_kst": "2026-11-09T02:12:05.242136+09:00",
+    "seconds": 20.326677165998262,
+    "exit_code": 0
+  },
+  "evaluation": {
+    "command": [
+      "/workspace/codex-backup-machine-learning/.venv/bin/python",
+      "-B",
+      "-u",
+      "-m",
+      "ynat_modeling.train_text_experiment",
+      "--run-dir",
+      "/workspace/codex-backup-machine-learning/output/ynat_social_improvement_20261109",
+      "--stage",
+      "evaluate"
+    ],
+    "started_at_kst": "2026-11-09T02:13:15.598034+09:00",
+    "seconds": 4.5057781350005826,
+    "exit_code": 0
+  },
+  "non_training_events": [
+    {
+      "event": "Initial sandbox HTTP probe",
+      "exit_code": 1,
+      "error": "URLError: <urlopen error [Errno 1] Operation not permitted>",
+      "resolution": "Authorized public source download via inherited Cloud proxy outside the filesystem sandbox succeeded."
+    },
+    {
+      "event": "Exploratory counting command",
+      "exit_code": 130,
+      "reason": "Stopped an inefficient repeated set construction; optimized lookup and completed the audit."
+    },
+    {
+      "event": "Redundant prepare invocation after successful preparation",
+      "exit_code": 1,
+      "error": "FileExistsError: prepared/data_audit.json",
+      "resolution": "Existing audited output was preserved; training used the successful prior preparation. No original input was overwritten."
+    }
+  ]
+}

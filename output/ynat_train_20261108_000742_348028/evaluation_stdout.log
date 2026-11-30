@@ -1,0 +1,6 @@
+Python: /workspace/codex-backup-machine-learning/.venv/bin/python
+MODE: evaluate
+
+RUN: ynat_modeling.evaluate
+
+EVALUATION_OK: /workspace/codex-backup-machine-learning/output/ynat_train_20261108_000742_348028/final_metrics.json

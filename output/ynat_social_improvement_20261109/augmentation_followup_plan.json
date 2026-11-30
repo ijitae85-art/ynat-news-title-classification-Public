@@ -1,0 +1,14 @@
+{
+  "created_at_kst": "2026-11-09T02:12:08.458491+09:00",
+  "candidate": {
+    "id": "hybrid_social15_c05_aug",
+    "kind": "hybrid",
+    "C": 0.5,
+    "social_weight": 1.5,
+    "augment": true
+  },
+  "reason": "The initial grid selected C0.5. The C1 typography candidate modestly improved the matched C1 validation macro-F1 and social F1. Test this combination once before Dev.",
+  "max_additional_candidates": 1,
+  "selection_rule": "Keep initial selected model unless follow-up has higher validation macro-F1 and still beats original B social F1.",
+  "uses_new_external_articles": false
+}

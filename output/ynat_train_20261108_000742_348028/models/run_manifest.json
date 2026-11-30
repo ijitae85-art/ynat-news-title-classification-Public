@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "vocab_sha256": "ae35fb7498e34e17ea880fd6075110eb833e789d8dddcfb31655e168c7c84939",
+  "vectors_sha256": "1189e7d492979a78e3fdb1d6bbd0404399a80030928d74363146785fb8e55c77",
+  "train_sha256": "72d5e3b9f85a14f1e71bd3e90701aaef1b8a26f1e381bf1d618f5901cdf19c22",
+  "valid_sha256": "448ab5d42d648c2279cae8f4eee1ffc829417c657640fc10f6de3ecc2176d21b",
+  "train_count": 41110,
+  "valid_count": 4568,
+  "embedding_policy": "frozen",
+  "selection_metric": "internal_valid_macro_f1",
+  "settings": {
+    "epochs": 20,
+    "patience": 3,
+    "batch_size": 64,
+    "lr": 0.001,
+    "clip_norm": 5.0,
+    "seed": 42
+  },
+  "models": [
+    "A",
+    "B",
+    "C"
+  ]
+}

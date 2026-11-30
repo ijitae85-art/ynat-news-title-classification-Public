@@ -1,0 +1,39 @@
+{
+  "reviewed_at_kst": "2026-11-09T02:12:56.057630+09:00",
+  "official_train_already_used": 45678,
+  "new_external_real_articles_added": 0,
+  "sources": [
+    {
+      "url": "https://github.com/KLUE-benchmark/KLUE",
+      "decision": "used_verified_raw_titles_and_annotations",
+      "license": "CC-BY-SA-4.0",
+      "finding": "All 45,678 official training articles already belong to the original train/val. Joined original GUIDs and labels; no validation or Dev examples moved into training."
+    },
+    {
+      "url": "https://github.com/jason9693/NNST-Naver-News-for-Standard-and-Technology-Database",
+      "decision": "not_added",
+      "finding": "A crawler/library with six publisher categories and an MIT code license. A compatible independently licensed labeled corpus was not established from its documentation."
+    },
+    {
+      "url": "https://github.com/Moog303/Korean_News_Classification",
+      "decision": "not_added",
+      "finding": "1,600 articles in eight categories. README does not establish a matching seven-category annotation policy or explicit dataset reuse terms."
+    },
+    {
+      "url": "https://github.com/eastshine94/Korean-News-Classification",
+      "decision": "not_added",
+      "finding": "The same eight-category 1,600-article task; documentation does not establish compatible labels and dataset reuse terms."
+    },
+    {
+      "url": "https://github.com/hotelshoe27/Korean-news-classification-using-BiLSTM",
+      "decision": "not_added",
+      "finding": "KBS crawling/classification project; a compatible licensed dataset was not established from the README."
+    },
+    {
+      "url": "https://github.com/airobotlab/XDAC",
+      "decision": "not_added",
+      "finding": "Human/LLM comment detection with gated access, not seven-way news-title topic labels."
+    }
+  ],
+  "supplement_used": "695 typography-only views of unanimously labeled original social training titles; not new articles or fabricated news."
+}

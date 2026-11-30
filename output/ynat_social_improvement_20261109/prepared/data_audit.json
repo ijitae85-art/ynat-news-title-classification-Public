@@ -1,0 +1,390 @@
+{
+  "source_manifest": {
+    "repository": "KLUE-benchmark/KLUE",
+    "commit": "3efd98708a40ff49251fddde35453f8fbb11f536",
+    "license": "CC-BY-SA-4.0",
+    "retrieved_at_kst": "2026-11-09T01:57:49.609743+09:00",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/KLUE-benchmark/KLUE/3efd98708a40ff49251fddde35453f8fbb11f536/klue_benchmark/ynat-v1.1/ynat-v1.1_train.json",
+        "file": "ynat-v1.1_train.json",
+        "bytes": 46089534,
+        "git_blob_sha1": "e74e912a66720294bd6fe70e69b0cd131a0a10d7",
+        "sha256": "e1ceadbcfc654bfbd241ac8170fe825ceeb6e7c0686f05181befeaef778d0031"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KLUE-benchmark/KLUE/3efd98708a40ff49251fddde35453f8fbb11f536/klue_benchmark/ynat-v1.1/ynat-v1.1_dev.json",
+        "file": "ynat-v1.1_dev.json",
+        "bytes": 9219447,
+        "git_blob_sha1": "f4fb92cc5d967b586ea5172c3da8c379ba31caf9",
+        "sha256": "608c7cab523aea7c3bab25c5dd4adba2458d4cae77322c523617ed3c4712433b"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KLUE-benchmark/KLUE/3efd98708a40ff49251fddde35453f8fbb11f536/License.md",
+        "file": "License.md",
+        "bytes": 20131,
+        "git_blob_sha1": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+        "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KLUE-benchmark/KLUE/3efd98708a40ff49251fddde35453f8fbb11f536/README.md",
+        "file": "README.md",
+        "bytes": 7721,
+        "git_blob_sha1": "d1bbda05babe29de724df72225e7e0ea9c3dc96c",
+        "sha256": "1f87facecc35feabf8ad25ecd2eda75bab8ea3ad074569b5239b4d57197ea059"
+      }
+    ]
+  },
+  "official_guid_and_label_matches": {
+    "train": 41110,
+    "val": 4568,
+    "dev": 9107
+  },
+  "official_extra_train_articles": 0,
+  "new_external_real_articles_added": 0,
+  "training_rows_after_deduplication": 41052,
+  "original_train_rows": 41110,
+  "removed_training_rows": [
+    {
+      "guid": "ynat-v1_train_40448",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_03783",
+      "reason": "canonical_title_matches_val_or_dev"
+    },
+    {
+      "guid": "ynat-v1_train_11633",
+      "reason": "conflicting_labels_for_same_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_28244",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_03237",
+      "reason": "canonical_title_matches_val_or_dev"
+    },
+    {
+      "guid": "ynat-v1_train_03475",
+      "reason": "conflicting_labels_for_same_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_42895",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_25323",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_39506",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_41613",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_08618",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_17159",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_04389",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_03995",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_33540",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_19646",
+      "reason": "conflicting_labels_for_same_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_23665",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_42173",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_27904",
+      "reason": "canonical_title_matches_val_or_dev"
+    },
+    {
+      "guid": "ynat-v1_train_30333",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_26268",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_33442",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_33679",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_23341",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_07758",
+      "reason": "conflicting_labels_for_same_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_16838",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_13349",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_04769",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_12169",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_34500",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_38140",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_35202",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_45068",
+      "reason": "canonical_title_matches_val_or_dev"
+    },
+    {
+      "guid": "ynat-v1_train_02725",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_44875",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_31901",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_43570",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_38132",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_39820",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_43553",
+      "reason": "canonical_title_matches_val_or_dev"
+    },
+    {
+      "guid": "ynat-v1_train_12443",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_41716",
+      "reason": "canonical_title_matches_val_or_dev"
+    },
+    {
+      "guid": "ynat-v1_train_06813",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_30666",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_19297",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_14152",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_41636",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_27597",
+      "reason": "canonical_title_matches_val_or_dev"
+    },
+    {
+      "guid": "ynat-v1_train_17290",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_26254",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_39221",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_02489",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_32804",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_37383",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_08402",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_16104",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_17097",
+      "reason": "duplicate_train_title"
+    },
+    {
+      "guid": "ynat-v1_train_01309",
+      "reason": "duplicate_train_title"
+    }
+  ],
+  "removal_counts": {
+    "duplicate_train_title": 47,
+    "canonical_title_matches_val_or_dev": 7,
+    "conflicting_labels_for_same_train_title": 4
+  },
+  "augmentation_rows": 695,
+  "augmentation_unique_parent_guids": 695,
+  "augmentation_policy": "Only original train, social, 3/3 first-scope agreement. Punctuation spacing keeps every alphanumeric character. Parent and view each weight0.5, preserving weight1 per original article.",
+  "first_scope_agreement": {
+    "train": {
+      "IT과학": {
+        "2": 2630,
+        "3": 2081
+      },
+      "경제": {
+        "2": 2325,
+        "3": 3181
+      },
+      "사회": {
+        "3": 1811,
+        "2": 2809
+      },
+      "생활문화": {
+        "2": 1656,
+        "3": 3520
+      },
+      "세계": {
+        "2": 2233,
+        "3": 5255
+      },
+      "스포츠": {
+        "3": 5855,
+        "2": 1113
+      },
+      "정치": {
+        "3": 4729,
+        "2": 1912
+      }
+    },
+    "val": {
+      "IT과학": {
+        "3": 213,
+        "2": 311
+      },
+      "경제": {
+        "3": 352,
+        "2": 260
+      },
+      "사회": {
+        "3": 196,
+        "2": 317
+      },
+      "생활문화": {
+        "3": 386,
+        "2": 189
+      },
+      "세계": {
+        "2": 238,
+        "3": 594
+      },
+      "스포츠": {
+        "3": 646,
+        "2": 128
+      },
+      "정치": {
+        "3": 528,
+        "2": 210
+      }
+    },
+    "dev": {
+      "IT과학": {
+        "2": 315,
+        "3": 239
+      },
+      "경제": {
+        "3": 781,
+        "2": 567
+      },
+      "사회": {
+        "2": 1397,
+        "3": 2304
+      },
+      "생활문화": {
+        "3": 865,
+        "2": 504
+      },
+      "세계": {
+        "3": 511,
+        "2": 324
+      },
+      "스포츠": {
+        "2": 138,
+        "3": 440
+      },
+      "정치": {
+        "3": 438,
+        "2": 284
+      }
+    }
+  },
+  "post_filter_canonical_title_overlap": {
+    "val": 0,
+    "dev": 0
+  },
+  "limitations": [
+    "Canonical title and source-article duplicates are checked; semantic paraphrase near-duplicates are not exhaustively excluded.",
+    "All official train articles were already in the original train/val splits. New typography views are not independent real articles.",
+    "Publisher predefined_news_category and annotator fields are never classifier features. Official label is kept."
+  ]
+}

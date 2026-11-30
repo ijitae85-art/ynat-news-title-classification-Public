@@ -1,0 +1,21 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>YNAT 성능 개선 실험</title><style>body{max-width:1050px;margin:36px auto;padding:0 24px;font:16px/1.7 system-ui,sans-serif;color:#203c43}h1{font-size:30px}table{width:100%;border-collapse:collapse}th,td{padding:8px;border:1px solid #ccd7dc;text-align:left}img{width:100%;height:auto}code{overflow-wrap:anywhere}a{color:#006d77}.note{padding:14px;background:#eaf4f4;border-radius:8px}</style>
+<h1>YNAT 성능 개선 실험 결과</h1>
+<p class="note"><b>6개 후보 모두 기준 모델의 검증 Macro-F1을 넘지 못해 기존 B(LSTM), 학습률0.001, seed42, 15에포크 모델을 유지했습니다.</b></p>
+<p>동일한 train41,110/val4,568, 원본 어휘89,434, 기존100차원 CBOW를 사용했습니다. 1단계는 학습 배치 단어 가림10%/25%와 UNK 고정/학습의4개 조합, 2단계는 원래 모델의 학습률0.0005/0.002입니다. 최대20에포크·patience3·batch64·clip5를 유지했습니다. 후보 설정과 후속 선택 규칙은 각 단계의 experiment_plan.json에 실행 전에 기록했습니다.</p>
+<table><tr><th>설정</th><th>최적 에포크</th><th>val 정확도</th><th>val Macro-F1</th><th>기준 대비 차이</th></tr>
+<tr><td>기준 B · lr0.001</td><td>15</td><td>73.07%</td><td>0.7097</td><td>—</td></tr>
+<tr><td>단어 가림10% · UNK 고정</td><td>17</td><td>73.16%</td><td>0.7045</td><td>-0.0052</td></tr>
+<tr><td>단어 가림25% · UNK 고정</td><td>8</td><td>72.15%</td><td>0.6970</td><td>-0.0127</td></tr>
+<tr><td>단어 가림10% · UNK 학습</td><td>16</td><td>73.88%</td><td>0.7052</td><td>-0.0045</td></tr>
+<tr><td>단어 가림25% · UNK 학습</td><td>8</td><td>71.96%</td><td>0.6944</td><td>-0.0152</td></tr>
+<tr><td>학습률0.0005</td><td>6</td><td>71.45%</td><td>0.6891</td><td>-0.0206</td></tr>
+<tr><td>학습률0.002</td><td>6</td><td>72.61%</td><td>0.6999</td><td>-0.0098</td></tr>
+</table><img src="validation_search.png" alt="검증 Macro-F1 비교">
+<p>seed42에서 기준선을 넘은 후보가 없어 사전에 정한 조건에 따라 추가 seed 실행과 A/C 확대 실험을 생략했습니다.</p>
+<p><b>이번 탐색에서는 Dev를 재평가하지 않았습니다.</b> 기존 B의 Dev 정확도57.47%·Macro-F1 0.5944는 이전 기준 실험의 수치입니다.</p>
+<h2>해석과 한계</h2><p>단어 가림과 UNK 학습은 미등록 단어를 견디는지 확인하는 후보였습니다. 일부 정확도가 올라가더라도 사전 선택 기준인 Macro-F1을 우선했습니다. 가려진 단어의 원래 의미를 UNK 벡터 하나로 복원할 수는 없습니다. 이번 조건에서의 결과이며, 모든 가림 확률·학습률·학습 예산에서의 결론은 아닙니다.</p>
+<p>원본의 val UNK23.24%/Dev UNK37.32%와 기존 토큰화·분할을 유지했습니다. 알려진 단어의 CBOW 벡터는 모든 후보에서 고정했고, UNK 학습 후보만 별도100개 파라미터를 갱신했습니다. 단어 가림은 train 배치 복사본에서만 적용했습니다.</p>
+<h2>검증과 재사용</h2><p>기존17개와 신규6개를 합친23개 단위검사 통과. 신규 검사는 UNK 수치 미분·원본 불변·패딩·저장/복원·기존 체크포인트 호환성을 포함합니다. 실제 기존 B 검증 점수 재현, 새 옵션 A/B/C 소량 학습·재로딩, 선택 모델의 공개 predict 명령으로 라벨을 제거한 val3건 추론이 통과했습니다. 원본7개와 기준 CBOW 해시를 다시 확인했습니다.</p>
+<p>selected_models/에 재사용할 A/B/C 모델, cbow_vectors.npz에 공통 벡터, source_snapshot/에 코드 사본을 보존했습니다. model_locations.json이 선택 모델을 가리킵니다. 실제 새 제목에는 기존과 같은 전처리 규칙으로 만든 ID 또는 tokens가 필요합니다.</p>
+<p>새 실험과 코드 변경은 현재 Cloud checkout에 저장했으며 GitHub에 업로드하지 않았습니다. 이전 기준 결과·원본 입력·기존 환경은 보존했습니다.</p>
+<ul><li><a href="validation_search.csv">6개 후보 비교 CSV</a></li><li><a href="experiment_result.json">실행 결과와 종료 코드</a></li><li><a href="model_locations.json">선택 모델 경로</a></li><li><a href="prediction_smoke/predictions.jsonl">추론 확인 출력</a></li><li><a href="postrun_integrity.json">원본·코드 검증</a></li><li><a href="artifact_manifest.json">결과 파일 해시</a></li></ul></html>
